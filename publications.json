@@ -5,9 +5,9 @@
   "source_note": "Cached snapshot of the OU Profiles publication list; per-record links point to ORO (oro.open.ac.uk), the Open University's research repository.",
   "fetched": "2026-10-20",
   "counts": {
-   "total": 509,
+   "total": 510,
    "by_type": {
-    "JournalArticle": 406,
+    "JournalArticle": 407,
     "Data": 12,
     "Presentation/ConferenceContribution": 79,
     "Report": 1,
@@ -25,6 +25,13 @@
   }
  },
  "publications": [
+  {
+   "type": "JournalArticle",
+   "year": 2026,
+   "title": "Electron temperatures derived from low-frequency observations of planetary nebulae",
+   "url": "https://glenn-white.github.io/preprints/hajduk-2026-pn-electron-temp.pdf",
+   "citation": "Hajduk, M., Shimwell, T., White, G. J., Haverkorn, M., Toalá, J. A., Dettmar, R.-J., & Hardcastle, M. J. (2026). Electron temperatures derived from low-frequency observations of planetary nebulae. Astronomy & Astrophysics (submitted)."
+  },
   {
    "type": "JournalArticle",
    "year": 2026,
