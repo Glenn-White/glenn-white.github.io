@@ -139,7 +139,7 @@
   }
 
   /* ---------- boot ---------- */
-  fetch("publications.json")
+  fetch("publications.json", { cache: "no-cache" }) // revalidate before use, so database updates appear immediately
     .then(function (r) {
       if (!r.ok) throw new Error("HTTP " + r.status);
       return r.json();
