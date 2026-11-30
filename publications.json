@@ -5,9 +5,9 @@
   "source_note": "Cached snapshot of the OU Profiles publication list; per-record links point to ORO (oro.open.ac.uk), the Open University's research repository.",
   "fetched": "2026-10-20",
   "counts": {
-   "total": 510,
+   "total": 511,
    "by_type": {
-    "JournalArticle": 407,
+    "JournalArticle": 408,
     "Data": 12,
     "Presentation/ConferenceContribution": 79,
     "Report": 1,
@@ -25,6 +25,13 @@
   }
  },
  "publications": [
+  {
+   "type": "JournalArticle",
+   "year": 2026,
+   "title": "ASTRA: An Autonomous Framework for Physics-Validated Analysis and Hypothesis Generation in Astrophysics",
+   "url": "https://oro.open.ac.uk/112863",
+   "citation": "White, G. J. (2026). ASTRA: An Autonomous Framework for Physics-Validated Analysis and Hypothesis Generation in Astrophysics. RAS Techniques and Instruments, 5."
+  },
   {
    "type": "JournalArticle",
    "year": 2026,

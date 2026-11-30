@@ -26,7 +26,7 @@ Contact: glenn.white@open.ac.uk · ORCID: 0000-0002-7126-691X
   in astronomy
 - [Projects](https://glenn-white.github.io/projects.html): LOFAR, STEREO, ALMA,
   and past missions — Herschel-SPIRE, Planck HFI, AKARI, Darwin, SPICA
-- [Publications](https://glenn-white.github.io/publications.html): 507
+- [Publications](https://glenn-white.github.io/publications.html): 511
   publications (1975–2026), searchable and filterable
 - [Machine-readable publication list](https://glenn-white.github.io/publications.json):
   the full publication record as JSON
