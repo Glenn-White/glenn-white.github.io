@@ -1,0 +1,43 @@
+name: Regenerate publications PDF
+
+# GitHub Pages is static hosting — nothing can run at the moment a visitor
+# clicks the download link. So the PDF is instead regenerated from the
+# publication database (publications.json) automatically whenever the
+# database changes, which keeps the download always in step with the list
+# shown on publications.html.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'publications.json'
+      - 'tools/make_publications_pdf.py'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build publications.pdf from the database
+        run: python tools/make_publications_pdf.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet publications.pdf; then
+            echo "publications.pdf is up to date — nothing to commit."
+            exit 0
+          fi
+          git add publications.pdf
+          git commit -m "chore: regenerate publications.pdf from publications.json [skip ci]"
+          git push
