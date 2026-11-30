@@ -13,578 +13,598 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Title (Glenn J. White — Publications) /Author (Glenn J. White) /Subject (Complete publication list, generated from publications.json) /Producer (tools/make_publications_pdf.py) /CreationDate (D:20260924172407) >>
+<< /Title (Glenn J. White — Publications) /Author (Glenn J. White) /Subject (Complete publication list, generated from publications.json) /Producer (tools/make_publications_pdf.py) /CreationDate (D:20261130171229) >>
 endobj
 6 0 obj
-<< /Length 6861 >>
+<< /Length 6889 >>
 stream
 BT /F2 21 Tf 0.047 0.110 0.188 rg 56 785.9 Td (Glenn J. White) Tj ET
 BT /F2 14 Tf 0.851 0.643 0.255 rg 56 765.9 Td (Publications) Tj ET
-BT /F1 8.5 Tf 0.420 0.450 0.500 rg 56 749.9 Td (507 publications, 1975 – 2026 · list generated from the publication database \(2026-09-23\), each entry linked to ORO.) Tj ET
+BT /F1 8.5 Tf 0.420 0.450 0.500 rg 56 749.9 Td (511 publications, 1975 – 2026 · list generated from the publication database \(2026-10-20\), each entry linked to ORO.) Tj ET
 q 0.851 0.643 0.255 rg 56 741.9 483.3 1.2 re f Q
 BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 715.9 Td (2026) Tj ET
 q 0.851 0.643 0.255 rg 56 711.4 26 2.2 re f Q
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 691.9 Td (Emeritus unbound) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 680.4 Td (Trilling, L., Chavalarias, D., Ovadi, J., Seebach, D., Skarstad, K., White, G. J., & Norris, V. \(2026\). Emeritus unbound.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 669.9 Td (EMBO Reports, 27, 4937-4939.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 659.4 Td (https://oro.open.ac.uk/111460/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 638.9 Td (The LOFAR Two-metre Sky Survey) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 627.4 Td (Shimwell, T. W., Hardcastle, M. J., Tasse, C., Drabent, A., Botteon, A., Williams, W. L., Best, P. N., Röttgering, H. J.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 616.9 Td (A., Brüggen, M., Brunetti, G., Callingham, J. R., Chy?y, K. T., Conway, J. E., De Gasperin, F., Haverkorn, M., Horellou,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 606.4 Td (C., Jackson, N., Miley, G. K., Morabito, L. K., …Wijnholds, S. \(2026\). The LOFAR Two-metre Sky Survey. Astronomy) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 595.9 Td (and Astrophysics, 707, A198.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 585.4 Td (https://oro.open.ac.uk/109235/) Tj ET
-BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 565.9 Td (2025) Tj ET
-q 0.851 0.643 0.255 rg 56 561.4 26 2.2 re f Q
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 541.9 Td (An S-shaped Filament Formed Due to Cloud–Cloud Collision in Molecular Cloud G178.28-00.61) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 530.4 Td (Zhang, T., Liu, T., Wu, Y., Feng, L., Jiao, S., Ward-Thompson, D., Traficante, A., Fraser, H. J., Di Francesco, J.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 519.9 Td (Johnstone, D., Goldsmith, P. F., Doi, Y., Liu, X., Lee, C. W., Xu, F., Yadav, R. K., White, G. J., Bronfman, L., Kuan,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 509.4 Td (Y.-J., …Quan, D. \(2025\). An S-shaped Filament Formed Due to Cloud–Cloud Collision in Molecular Cloud) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 498.9 Td (G178.28-00.61. Astrophysical Journal Supplement, 280, 25.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 488.4 Td (https://oro.open.ac.uk/105758/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 467.9 Td (Cool Dark Gas in Cygnus X: The First Large-scale Mapping of Low-frequency Carbon Recombination Lines) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 456.4 Td (Emig, K. L., Salas, P., Anderson, L. D., Roshi, D. A., Bonne, L., Bolatto, A. D., Grenier, I. A., Levy, R. C., Linville, D. J.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 445.9 Td (Luisi, M., Owens, M. R., Poojapriyatharsheni, J., Schneider, N., Tibaldo, L., Tielens, A. G. G. M., Walch, S. K., & White,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 435.4 Td (G. J. \(2025\). Cool Dark Gas in Cygnus X: The First Large-scale Mapping of Low-frequency Carbon Recombination) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 424.9 Td (Lines. Astrophysical Journal, 992\(2\), 216.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 414.4 Td (https://oro.open.ac.uk/106692/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 393.9 Td (Host galaxy identification of LOFAR sources in the Euclid Deep Field North) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 382.4 Td (Bisigello, L., Giulietti, M., Prandoni, I., Bondi, M., Bonato, M., Magliocchetti, M., Rottgering, H., Morabito, L. K., &) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 371.9 Td (White, G. J. \(2025\). Host galaxy identification of LOFAR sources in the Euclid Deep Field North. The Open Journal of) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 361.4 Td (Astrophysics, 8.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 350.9 Td (https://oro.open.ac.uk/105882/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 330.4 Td (Magnetic fields in planetary nebulae detected through non-thermal radio continuum emission) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 318.9 Td (Hajduk, M., Shimwell, T., White, G., Haverkorn, M., Toalá, J. A., & Dettmar, R.-J. \(2025\). Magnetic fields in planetary) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 308.4 Td (nebulae detected through non-thermal radio continuum emission. Astronomy and Astrophysics, 703, L5.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 297.9 Td (https://oro.open.ac.uk/107059/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 277.4 Td (The JCMT Gould Belt Survey Complete Core Catalogue: core mass function variations between nearby molecular) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 265.9 Td (clouds) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 254.4 Td (Pattle, K., Francesco, J. D., Hatchell, J., Kirk, H., Sadavoy, S., Ward-Thompson, D., Johnstone, D., Nittala, S., Kerr, R.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 243.9 Td (Keown, J., Butner, H., Coudé, S., Currie, M., Friesen, R., Jenness, T., Knee, L., & White, G. \(2025\). The JCMT Gould) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 233.4 Td (Belt Survey Complete Core Catalogue: core mass function variations between nearby molecular clouds. Monthly Notices) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 222.9 Td (of the Royal Astronomical Society, 543\(4\), 3547-3612.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 212.4 Td (https://oro.open.ac.uk/106441/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 191.9 Td (The JCMT Gould Belt Survey: first results from the Corona Australis molecular cloud and evidence of variable) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 180.4 Td (dust emissivity indices in the Coronet region) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 168.9 Td (Pattle, K., Bresnahan, D., Ward-Thompson, D., Kirk, H., Kirk, J. M., Berry, D. S., Broekhoven-Fiene, H., Hatchell, J.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 158.4 Td (Jenness, T., Johnstone, D., Mottram, J. C., Duarte-Cabral, A., Francesco, J. D., Hogerheijde, M. R., Bastien, P., Butner,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 147.9 Td (H. M., Chen, M., Chrysostomou, A., Coudé, S., …Zhu, M. \(2025\). The JCMT Gould Belt Survey: first results from the) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 137.4 Td (Corona Australis molecular cloud and evidence of variable dust emissivity indices in the Coronet region. Monthly) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 126.9 Td (Notices of the Royal Astronomical Society, 537\(2\), 2127-2150.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 116.4 Td (https://oro.open.ac.uk/102254/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 691.9 Td (ASTRA: An Autonomous Framework for Physics-Validated Analysis and Hypothesis Generation in Astrophysics) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 680.4 Td (White, G. J. \(2026\). ASTRA: An Autonomous Framework for Physics-Validated Analysis and Hypothesis Generation in) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 669.9 Td (Astrophysics. RAS Techniques and Instruments, 5.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 659.4 Td (https://oro.open.ac.uk/112863) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 638.9 Td (Electron temperatures derived from low-frequency radio observations of planetary nebulae) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 627.4 Td (Hajduk, M., Shimwell, T., White, G. J., Haverkorn, M., Toalá, J. A., Dettmar, R.-J., & Hardcastle, M. J. \(2026\).) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 616.9 Td (Electron temperatures derived from low-frequency radio observations of planetary nebulae. Astronomy & Astrophysics) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 606.4 Td (\(in press\).) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 595.9 Td (https://glenn-white.github.io/preprints/hajduk-2026-pn-electron-temp.pdf) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 575.4 Td (B-fields In STar-forming Region Observations \(BISTRO\): Dual-Wavelength Constraints on Size-Dependent Grain) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 563.9 Td (Alignment in Star-Forming Regions) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 552.4 Td (Furuya, R. S., Berry, D., Bastien, P., Hasegawa, T., Matsumura, M., Hoang, T., Fanciullo, L., Iwasaki, K., Coudé, S.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 541.9 Td (Onaka, T., …White, G. J., …, and the BISTRO Collaboration \(2026\). B-fields In STar-forming Region Observations) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 531.4 Td (\(BISTRO\): Dual-Wavelength Constraints on Size-Dependent Grain Alignment in Star-Forming Regions. Publications of) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 520.9 Td (the Astronomical Society of Japan \(in press\). arXiv:2610.29285.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 510.4 Td (https://arxiv.org/abs/2610.29285) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 489.9 Td (ALOHA IRDCs Molecular Line Follow-up: I. Gas properties and kinematics) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 478.4 Td (Xie, J., Yan, Y., Ren, Z., ... White, G. J., ... \(2026\). ALOHA IRDCs Molecular Line Follow-up: I. Gas properties and) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 467.9 Td (kinematics. Astronomy & Astrophysics.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 457.4 Td (https://www.aanda.org/articles/aa/full_html/2026/10/aa60609-26/aa60609-26.html) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 436.9 Td (Emeritus unbound) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 425.4 Td (Trilling, L., Chavalarias, D., Ovadi, J., Seebach, D., Skarstad, K., White, G. J., & Norris, V. \(2026\). Emeritus unbound.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 414.9 Td (EMBO Reports, 27, 4937-4939.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 404.4 Td (https://oro.open.ac.uk/111460/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 383.9 Td (The LOFAR Two-metre Sky Survey) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 372.4 Td (Shimwell, T. W., Hardcastle, M. J., Tasse, C., Drabent, A., Botteon, A., Williams, W. L., Best, P. N., Röttgering, H. J.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 361.9 Td (A., Brüggen, M., Brunetti, G., Callingham, J. R., Chy?y, K. T., Conway, J. E., De Gasperin, F., Haverkorn, M., Horellou,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 351.4 Td (C., Jackson, N., Miley, G. K., Morabito, L. K., …Wijnholds, S. \(2026\). The LOFAR Two-metre Sky Survey. Astronomy) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 340.9 Td (and Astrophysics, 707, A198.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 330.4 Td (https://oro.open.ac.uk/109235/) Tj ET
+BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 310.9 Td (2025) Tj ET
+q 0.851 0.643 0.255 rg 56 306.4 26 2.2 re f Q
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 286.9 Td (An S-shaped Filament Formed Due to Cloud–Cloud Collision in Molecular Cloud G178.28-00.61) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 275.4 Td (Zhang, T., Liu, T., Wu, Y., Feng, L., Jiao, S., Ward-Thompson, D., Traficante, A., Fraser, H. J., Di Francesco, J.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 264.9 Td (Johnstone, D., Goldsmith, P. F., Doi, Y., Liu, X., Lee, C. W., Xu, F., Yadav, R. K., White, G. J., Bronfman, L., Kuan,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 254.4 Td (Y.-J., …Quan, D. \(2025\). An S-shaped Filament Formed Due to Cloud–Cloud Collision in Molecular Cloud) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 243.9 Td (G178.28-00.61. Astrophysical Journal Supplement, 280, 25.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 233.4 Td (https://oro.open.ac.uk/105758/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 212.9 Td (Cool Dark Gas in Cygnus X: The First Large-scale Mapping of Low-frequency Carbon Recombination Lines) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 201.4 Td (Emig, K. L., Salas, P., Anderson, L. D., Roshi, D. A., Bonne, L., Bolatto, A. D., Grenier, I. A., Levy, R. C., Linville, D. J.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 190.9 Td (Luisi, M., Owens, M. R., Poojapriyatharsheni, J., Schneider, N., Tibaldo, L., Tielens, A. G. G. M., Walch, S. K., & White,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 180.4 Td (G. J. \(2025\). Cool Dark Gas in Cygnus X: The First Large-scale Mapping of Low-frequency Carbon Recombination) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 169.9 Td (Lines. Astrophysical Journal, 992\(2\), 216.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 159.4 Td (https://oro.open.ac.uk/106692/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 138.9 Td (Host galaxy identification of LOFAR sources in the Euclid Deep Field North) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 127.4 Td (Bisigello, L., Giulietti, M., Prandoni, I., Bondi, M., Bonato, M., Magliocchetti, M., Rottgering, H., Morabito, L. K., &) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 116.9 Td (White, G. J. \(2025\). Host galaxy identification of LOFAR sources in the Euclid Deep Field North. The Open Journal of) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 106.4 Td (Astrophysics, 8.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 95.9 Td (https://oro.open.ac.uk/105882/) Tj ET
 BT /F1 8 Tf 0.420 0.450 0.500 rg 257.64 32 Td (page 1 of 52) Tj ET
 endstream
 endobj
 7 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R/Annots [<< /Subtype /Link /Rect [66 657.4 185.9 668.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/111460/) >> >> << /Subtype /Link /Rect [66 583.4 185.9 594.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/109235/) >> >> << /Subtype /Link /Rect [66 486.4 185.9 497.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/105758/) >> >> << /Subtype /Link /Rect [66 412.4 185.9 423.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/106692/) >> >> << /Subtype /Link /Rect [66 348.9 185.9 359.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/105882/) >> >> << /Subtype /Link /Rect [66 295.9 185.9 306.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/107059/) >> >> << /Subtype /Link /Rect [66 210.4 185.9 221.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/106441/) >> >> << /Subtype /Link /Rect [66 114.4 185.9 125.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/102254/) >> >>] >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R/Annots [<< /Subtype /Link /Rect [66 657.4 182.9 668.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/112863) >> >> << /Subtype /Link /Rect [66 593.9 340.2 604.9] /Border [0 0 0] /A << /S /URI /URI (https://glenn-white.github.io/preprints/hajduk-2026-pn-electron-temp.pdf) >> >> << /Subtype /Link /Rect [66 508.4 196.6 519.4] /Border [0 0 0] /A << /S /URI /URI (https://arxiv.org/abs/2610.29285) >> >> << /Subtype /Link /Rect [66 455.4 396.1 466.4] /Border [0 0 0] /A << /S /URI /URI (https://www.aanda.org/articles/aa/full_html/2026/10/aa60609-26/aa60609-26.html) >> >> << /Subtype /Link /Rect [66 402.4 185.9 413.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/111460/) >> >> << /Subtype /Link /Rect [66 328.4 185.9 339.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/109235/) >> >> << /Subtype /Link /Rect [66 231.4 185.9 242.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/105758/) >> >> << /Subtype /Link /Rect [66 157.4 185.9 168.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/106692/) >> >> << /Subtype /Link /Rect [66 93.9 185.9 104.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/105882/) >> >>] >>
 endobj
 8 0 obj
-<< /Length 7027 >>
+<< /Length 7963 >>
 stream
 BT /F1 8 Tf 0.420 0.450 0.500 rg 56 791.9 Td (Glenn J. White — Publications) Tj ET
-BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 769.9 Td (2024) Tj ET
-q 0.851 0.643 0.255 rg 56 765.4 26 2.2 re f Q
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 745.9 Td (A GMRT 610 MHz radio survey of the North Ecliptic Pole \(NEP, ADF-N\) / Euclid Deep Field North) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 734.4 Td (White, G. J., Barrufet, L., Serjeant, S., Pearson, C. P., Sedgwick, C., Pal, S., Shimwell, T. W., Sirothia, S. K., Chiu, P.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 723.9 Td (Oi, N., Takagi, T., Shim, H., Matsuhara, H., Patra, D., Malkan, M., Kim, H. K., Nakagawa, T., Malek, K., Burgarella, D.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 713.4 Td (& Ishigaki, T. \(2024\). A GMRT 610 MHz radio survey of the North Ecliptic Pole \(NEP, ADF-N\) / Euclid Deep Field) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 702.9 Td (North. Monthly Notices of the Royal Astronomical Society, 535\(2\), 1406-1425.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 692.4 Td (https://oro.open.ac.uk/99737/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 671.9 Td (A study of Galactic Plane <i>Planck</i> Galactic cold clumps observed by SCOPE and the JCMT Plane Survey) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 660.4 Td (Eden, D. J., Liu, T., Moore, T. J. T., Di Francesco, J., Fuller, G., Kim, K.-T., Li, D., Liu, S.-Y., Plume, R., Tatematsu,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 649.9 Td (K., Thompson, M. A., Wu, Y., Bronfman, L., Butner, H. M., Currie, M. J., Garay, G., Goldsmith, P. F., Hirano, N.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 639.4 Td (Johnstone, D., …Yadav, R. K. \(2024\). A study of Galactic Plane Planck Galactic cold clumps observed by SCOPE and) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 628.9 Td (the JCMT Plane Survey. Monthly Notices of the Royal Astronomical Society, 530\(4\), 5192-5208.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 618.4 Td (https://oro.open.ac.uk/97543/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 597.9 Td (Effects of galaxy environment on merger fraction) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 586.4 Td (Pearson, W. J., Santos, D. J. D., Goto, T., Huang, T.-C., Kim, S. J., Matsuhara, H., Pollo, A., Ho, S. C.-C., Hwang, H. S.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 575.9 Td (Ma?ek, K., Nakagawa, T., Romano, M., Serjeant, S., Suelves, L. E., Shim, H., & White, G. J. \(2024\). Effects of galaxy) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 565.4 Td (environment on merger fraction. Astronomy and Astrophysics, 686, A94.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 554.9 Td (https://oro.open.ac.uk/98504/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 534.4 Td (JCMT 850 mu m Continuum Observations of Density Structures in the G35 Molecular Complex) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 522.9 Td (Shen, X., Liu, H.-L., Ren, Z., Tej, A., Li, D., Liu, H. B., Fuller, G. A., Xie, J., Jiao, S., Yang, A., Koch, P. M., Xu, F.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 512.4 Td (Sanhueza, P., Diep, P. N., Peretto, N., Yadav, R. K., Kramer, B. H., Sugiyama, K., Rawlings, M. G., …Wang, C. \(2024\).) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 501.9 Td (JCMT 850 mu m Continuum Observations of Density Structures in the G35 Molecular Complex. Astrophysical Journal,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 491.4 Td (974\(2\), 239.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 480.9 Td (https://oro.open.ac.uk/100395/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 460.4 Td (LOFAR HBA observations of the Euclid Deep Field North \(EDFN\)) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 448.9 Td (Bondi, M., Scaramella, R., Zamorani, G., Ciliegi, P., Vitello, F., Arias, M., Best, P. N., Bonato, M., Botteon, A., Brienza,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 438.4 Td (M., Brunetti, G., Hardcastle, M. J., Magliocchetti, M., Massaro, F., Morabito, L. K., Pentericci, L., Prandoni, I.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 427.9 Td (Röttgering, H. J. A., Shimwell, T. W., …White, G. J. \(2024\). LOFAR HBA observations of the Euclid Deep Field North) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 417.4 Td (\(EDFN\). Astronomy and Astrophysics, 683, A179.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 406.9 Td (https://oro.open.ac.uk/97209/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 386.4 Td (On the Scarcity of Dense Cores \( n > 10<sup>5</sup> cm <sup>-3</sup> \) in High-latitude Planck Galactic Cold) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 374.9 Td (Clumps) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 363.4 Td (Xu, F., Wang, K., Liu, T., Eden, D., Liu, X., Juvela, M., He, J., Johnstone, D., Goldsmith, P., Garay, G., Wu, Y., Soam,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 352.9 Td (A., Traficante, A., Ristorcelli, I., Falgarone, E., Chen, H.-R. V., Hirano, N., Doi, Y., Kwon, W., …Tóth, L. V. \(2024\). On) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 342.4 Td (the Scarcity of Dense Cores \( n > 105 cm -3 \) in High-latitude Planck Galactic Cold Clumps. Astrophysical Journal) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 331.9 Td (Letters, 963, L9.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 321.4 Td (https://oro.open.ac.uk/96066/) Tj ET
-BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 301.9 Td (2023) Tj ET
-q 0.851 0.643 0.255 rg 56 297.4 26 2.2 re f Q
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 277.9 Td (V-LoTSS: The circularly polarised LOFAR Two-metre Sky Survey) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 266.4 Td (Callingham, J. R., Shimwell, T. W., Vedantham, H. K., Bassa, C. G., O’Sullivan, S. P., Yiu, T. W. H., Bloot, S., Best, P.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 255.9 Td (N., Hardcastle, M. J., Haverkorn, M., Kavanagh, R. D., Lamy, L., Pope, B. J. S., Röttgering, H. J. A., Schwarz, D. J.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 245.4 Td (Tasse, C., van Weeren, R. J., White, G. J., Zarka, P., …Zheng, J. \(2023\). V-LoTSS: The circularly polarised LOFAR) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 234.9 Td (Two-metre Sky Survey. Astronomy and Astrophysics, 670, A124.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 224.4 Td (https://oro.open.ac.uk/88112/) Tj ET
-BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 204.9 Td (2022) Tj ET
-q 0.851 0.643 0.255 rg 56 200.4 26 2.2 re f Q
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 180.9 Td (Filamentary structures of ionized gas in Cygnus X) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 169.4 Td (Emig, K. L., White, G. J., Salas, P., Karim, R. L., van Weeren, R. J., Teuben, P. J., Zavagno, A., Chiu, P., Haverkorn,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 158.9 Td (M., Oonk, J. B. R., Orrú, E., Polderman, I. M., Reich, W., Röttgering, H. J. A., & Tielens, A. G. G. M. \(2022\).) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 148.4 Td (Filamentary structures of ionized gas in Cygnus X. Astronomy and Astrophysics, 664, A88.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 137.9 Td (https://oro.open.ac.uk/85080/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 768.9 Td (Magnetic fields in planetary nebulae detected through non-thermal radio continuum emission) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 757.4 Td (Hajduk, M., Shimwell, T., White, G., Haverkorn, M., Toalá, J. A., & Dettmar, R.-J. \(2025\). Magnetic fields in planetary) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 746.9 Td (nebulae detected through non-thermal radio continuum emission. Astronomy and Astrophysics, 703, L5.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 736.4 Td (https://oro.open.ac.uk/107059/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 715.9 Td (The JCMT Gould Belt Survey Complete Core Catalogue: core mass function variations between nearby molecular) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 704.4 Td (clouds) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 692.9 Td (Pattle, K., Francesco, J. D., Hatchell, J., Kirk, H., Sadavoy, S., Ward-Thompson, D., Johnstone, D., Nittala, S., Kerr, R.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 682.4 Td (Keown, J., Butner, H., Coudé, S., Currie, M., Friesen, R., Jenness, T., Knee, L., & White, G. \(2025\). The JCMT Gould) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 671.9 Td (Belt Survey Complete Core Catalogue: core mass function variations between nearby molecular clouds. Monthly Notices) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 661.4 Td (of the Royal Astronomical Society, 543\(4\), 3547-3612.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 650.9 Td (https://oro.open.ac.uk/106441/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 630.4 Td (The JCMT Gould Belt Survey: first results from the Corona Australis molecular cloud and evidence of variable) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 618.9 Td (dust emissivity indices in the Coronet region) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 607.4 Td (Pattle, K., Bresnahan, D., Ward-Thompson, D., Kirk, H., Kirk, J. M., Berry, D. S., Broekhoven-Fiene, H., Hatchell, J.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 596.9 Td (Jenness, T., Johnstone, D., Mottram, J. C., Duarte-Cabral, A., Francesco, J. D., Hogerheijde, M. R., Bastien, P., Butner,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 586.4 Td (H. M., Chen, M., Chrysostomou, A., Coudé, S., …Zhu, M. \(2025\). The JCMT Gould Belt Survey: first results from the) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 575.9 Td (Corona Australis molecular cloud and evidence of variable dust emissivity indices in the Coronet region. Monthly) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 565.4 Td (Notices of the Royal Astronomical Society, 537\(2\), 2127-2150.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 554.9 Td (https://oro.open.ac.uk/102254/) Tj ET
+BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 535.4 Td (2024) Tj ET
+q 0.851 0.643 0.255 rg 56 530.9 26 2.2 re f Q
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 511.4 Td (A GMRT 610 MHz radio survey of the North Ecliptic Pole \(NEP, ADF-N\) / Euclid Deep Field North) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 499.9 Td (White, G. J., Barrufet, L., Serjeant, S., Pearson, C. P., Sedgwick, C., Pal, S., Shimwell, T. W., Sirothia, S. K., Chiu, P.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 489.4 Td (Oi, N., Takagi, T., Shim, H., Matsuhara, H., Patra, D., Malkan, M., Kim, H. K., Nakagawa, T., Malek, K., Burgarella, D.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 478.9 Td (& Ishigaki, T. \(2024\). A GMRT 610 MHz radio survey of the North Ecliptic Pole \(NEP, ADF-N\) / Euclid Deep Field) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 468.4 Td (North. Monthly Notices of the Royal Astronomical Society, 535\(2\), 1406-1425.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 457.9 Td (https://oro.open.ac.uk/99737/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 437.4 Td (A study of Galactic Plane <i>Planck</i> Galactic cold clumps observed by SCOPE and the JCMT Plane Survey) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 425.9 Td (Eden, D. J., Liu, T., Moore, T. J. T., Di Francesco, J., Fuller, G., Kim, K.-T., Li, D., Liu, S.-Y., Plume, R., Tatematsu,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 415.4 Td (K., Thompson, M. A., Wu, Y., Bronfman, L., Butner, H. M., Currie, M. J., Garay, G., Goldsmith, P. F., Hirano, N.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 404.9 Td (Johnstone, D., …Yadav, R. K. \(2024\). A study of Galactic Plane Planck Galactic cold clumps observed by SCOPE and) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 394.4 Td (the JCMT Plane Survey. Monthly Notices of the Royal Astronomical Society, 530\(4\), 5192-5208.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 383.9 Td (https://oro.open.ac.uk/97543/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 363.4 Td (Effects of galaxy environment on merger fraction) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 351.9 Td (Pearson, W. J., Santos, D. J. D., Goto, T., Huang, T.-C., Kim, S. J., Matsuhara, H., Pollo, A., Ho, S. C.-C., Hwang, H. S.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 341.4 Td (Ma?ek, K., Nakagawa, T., Romano, M., Serjeant, S., Suelves, L. E., Shim, H., & White, G. J. \(2024\). Effects of galaxy) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 330.9 Td (environment on merger fraction. Astronomy and Astrophysics, 686, A94.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 320.4 Td (https://oro.open.ac.uk/98504/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 299.9 Td (JCMT 850 mu m Continuum Observations of Density Structures in the G35 Molecular Complex) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 288.4 Td (Shen, X., Liu, H.-L., Ren, Z., Tej, A., Li, D., Liu, H. B., Fuller, G. A., Xie, J., Jiao, S., Yang, A., Koch, P. M., Xu, F.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 277.9 Td (Sanhueza, P., Diep, P. N., Peretto, N., Yadav, R. K., Kramer, B. H., Sugiyama, K., Rawlings, M. G., …Wang, C. \(2024\).) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 267.4 Td (JCMT 850 mu m Continuum Observations of Density Structures in the G35 Molecular Complex. Astrophysical Journal,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 256.9 Td (974\(2\), 239.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 246.4 Td (https://oro.open.ac.uk/100395/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 225.9 Td (LOFAR HBA observations of the Euclid Deep Field North \(EDFN\)) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 214.4 Td (Bondi, M., Scaramella, R., Zamorani, G., Ciliegi, P., Vitello, F., Arias, M., Best, P. N., Bonato, M., Botteon, A., Brienza,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 203.9 Td (M., Brunetti, G., Hardcastle, M. J., Magliocchetti, M., Massaro, F., Morabito, L. K., Pentericci, L., Prandoni, I.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 193.4 Td (Röttgering, H. J. A., Shimwell, T. W., …White, G. J. \(2024\). LOFAR HBA observations of the Euclid Deep Field North) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 182.9 Td (\(EDFN\). Astronomy and Astrophysics, 683, A179.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 172.4 Td (https://oro.open.ac.uk/97209/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 151.9 Td (On the Scarcity of Dense Cores \( n > 10<sup>5</sup> cm <sup>-3</sup> \) in High-latitude Planck Galactic Cold) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 140.4 Td (Clumps) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 128.9 Td (Xu, F., Wang, K., Liu, T., Eden, D., Liu, X., Juvela, M., He, J., Johnstone, D., Goldsmith, P., Garay, G., Wu, Y., Soam,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 118.4 Td (A., Traficante, A., Ristorcelli, I., Falgarone, E., Chen, H.-R. V., Hirano, N., Doi, Y., Kwon, W., …Tóth, L. V. \(2024\). On) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 107.9 Td (the Scarcity of Dense Cores \( n > 105 cm -3 \) in High-latitude Planck Galactic Cold Clumps. Astrophysical Journal) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 97.4 Td (Letters, 963, L9.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 86.9 Td (https://oro.open.ac.uk/96066/) Tj ET
 BT /F1 8 Tf 0.420 0.450 0.500 rg 257.64 32 Td (page 2 of 52) Tj ET
 endstream
 endobj
 9 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R/Annots [<< /Subtype /Link /Rect [66 690.4 180.4 701.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/99737/) >> >> << /Subtype /Link /Rect [66 616.4 180.4 627.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/97543/) >> >> << /Subtype /Link /Rect [66 552.9 180.4 563.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/98504/) >> >> << /Subtype /Link /Rect [66 478.9 185.9 489.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/100395/) >> >> << /Subtype /Link /Rect [66 404.9 180.4 415.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/97209/) >> >> << /Subtype /Link /Rect [66 319.4 180.4 330.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/96066/) >> >> << /Subtype /Link /Rect [66 222.4 180.4 233.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/88112/) >> >> << /Subtype /Link /Rect [66 135.9 180.4 146.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/85080/) >> >>] >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R/Annots [<< /Subtype /Link /Rect [66 734.4 185.9 745.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/107059/) >> >> << /Subtype /Link /Rect [66 648.9 185.9 659.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/106441/) >> >> << /Subtype /Link /Rect [66 552.9 185.9 563.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/102254/) >> >> << /Subtype /Link /Rect [66 455.9 180.4 466.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/99737/) >> >> << /Subtype /Link /Rect [66 381.9 180.4 392.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/97543/) >> >> << /Subtype /Link /Rect [66 318.4 180.4 329.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/98504/) >> >> << /Subtype /Link /Rect [66 244.4 185.9 255.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/100395/) >> >> << /Subtype /Link /Rect [66 170.4 180.4 181.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/97209/) >> >> << /Subtype /Link /Rect [66 84.9 180.4 95.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/96066/) >> >>] >>
 endobj
 10 0 obj
-<< /Length 7098 >>
+<< /Length 7186 >>
 stream
 BT /F1 8 Tf 0.420 0.450 0.500 rg 56 791.9 Td (Glenn J. White — Publications) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 768.9 Td (Multiwavelength properties of 850-mum selected sources from the North Ecliptic Pole SCUBA-2 survey) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 757.4 Td (Shim, H., Lee, D., Kim, Y., Scott, D., Serjeant, S., Ao, Y., Barrufet, L., Chapman, S. C., Clements, D. L., Conselice, C.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 746.9 Td (J., Goto, T., Greve, T. R., Hwang, H. S., Im, M., Jeong, W.-S., Kim, H. K., Kim, M., Kim, S. J., Kong, A. K. H., …Woo,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 736.4 Td (J.-H. \(2022\). Multiwavelength properties of 850-mum selected sources from the North Ecliptic Pole SCUBA-2 survey.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 725.9 Td (Monthly Notices of the Royal Astronomical Society, 514\(2\), 2915-2935.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 715.4 Td (https://oro.open.ac.uk/84467/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 694.9 Td (Radio detection of chemically peculiar stars with LOFAR) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 683.4 Td (Hajduk, M., Leto, P., Vedantham, H., Trigilio, C., Haverkorn, M., Shimwell, T., Callingham, J. R., & White, G. J.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 672.9 Td (\(2022\). Radio detection of chemically peculiar stars with LOFAR. Astronomy and Astrophysics, 665, A152.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 662.4 Td (https://oro.open.ac.uk/86153/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 641.9 Td (The LOFAR Two-metre Sky Survey V. Second data release) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 630.4 Td (Shimwell, T. W., Hardcastle, M. J., Tasse, C., Best, P. N., Röttgering, H. J. A., Williams, W. L., Botteon, A., Drabent,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 619.9 Td (A., Mechev, A., Shulevski, A., van Weeren, R. J., Bester, L., Brüggen, M., Brunetti, G., Callingham, J. R., Chy?y, K. T.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 609.4 Td (Conway, J. E., Dijkema, T. J., Duncan, K., …Zheng, J. \(2022\). The LOFAR Two-metre Sky Survey V. Second data) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 598.9 Td (release. Astronomy and Astrophysics, 659, A1.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 588.4 Td (https://oro.open.ac.uk/82547/) Tj ET
-BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 568.9 Td (2021) Tj ET
-q 0.851 0.643 0.255 rg 56 564.4 26 2.2 re f Q
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 544.9 Td (A population of galaxy-scale jets discovered using LOFAR) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 533.4 Td (Webster, B., Croston, J. H., Mingo, B., Baldi, R. D., Barkus, B., Gürkan, G., Hardcastle, M. J., Morganti, R., Röttgering,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 522.9 Td (H. J. A., Sabater, J., Shimwell, T. W., Tasse, C., & White, G. J. \(2021\). A population of galaxy-scale jets discovered) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 512.4 Td (using LOFAR. Monthly Notices of the Royal Astronomical Society, 500\(4\), 4921-4936.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 501.9 Td (https://oro.open.ac.uk/73619/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 481.4 Td (Cloud structures in M 17 SWex: Possible cloud–cloud collision) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 469.9 Td (Kinoshita, S. W., Nakamura, F., Nguyen-Luong, Q., Wu, B., Shimoikura, T., Sugitani, K., Dobashi, K., Takemura, H.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 459.4 Td (Sanhueza, P., Kim, K.-T., Kang, H., Evans, N. J., White, G. J., & Fallscheer, C. \(2021\). Cloud structures in M 17) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 448.9 Td (SWex: Possible cloud–cloud collision. Publications of Astronomical Society of Japan, 73\(1\), S300-S320, psaa053.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 438.4 Td (https://oro.open.ac.uk/71155/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 417.9 Td (Evidence for Cold Plasma in Planetary Nebulae From Radio Observations With the LOw Frequency ARray) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 406.4 Td (\(LOFAR\)) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 394.9 Td (Hajduk, M., Haverkorn, M., Shimwell, T., Olech, M., Callingham, J. R., Vedantham, H. K., White, G. J., Iacobelli, M., &) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 384.4 Td (Drabent, A. \(2021\). Evidence for Cold Plasma in Planetary Nebulae From Radio Observations With the LOw Frequency) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 373.9 Td (ARray \(LOFAR\). Astrophysical Journal, 919\(2\), 121.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 363.4 Td (https://oro.open.ac.uk/79302/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 342.9 Td (Faint objects in motion: the new frontier of high precision astrometry) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 331.4 Td (Malbet, F., Boehm, C., Krone-Martins, A., Amorim, A., Anglada-Escudé, G., Brandeker, A., Courbin, F., Ensslin, T.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 320.9 Td (Falcão, A., Freese, K., Holl, B., Labadie, L., Léger, A., Mamon, G. A., McArthur, B., Mora, A., Shao, M., Sozzetti, A.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 310.4 Td (Spolyar, D., …Yamada, Y. \(2021\). Faint objects in motion: the new frontier of high precision astrometry. Experimental) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 299.9 Td (Astronomy, 51, 845-886.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 289.4 Td (https://oro.open.ac.uk/79105/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 268.9 Td (Globules and pillars in Cygnus X: III. Herschel and upGREAT/SOFIA far-infrared spectroscopy of the globule IRAS) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 257.4 Td (20319+3958 in Cygnus X) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 245.9 Td (Schneider, N., Röllig, M., Polehampton, E. T., Comerón, F., Djupvik, A. A., Makai, Z., Buchbender, C., Simon, R.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 235.4 Td (Bontemps, S., Güsten, R., White, G., Okada, Y., Parikka, A., & Rothbart, N. \(2021\). Globules and pillars in Cygnus X: III.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 224.9 Td (Herschel and upGREAT/SOFIA far-infrared spectroscopy of the globule IRAS 20319+3958 in Cygnus X. Astronomy and) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 214.4 Td (Astrophysics, 653, A108.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 203.9 Td (https://oro.open.ac.uk/79300/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 183.4 Td (Resolved spectral variations of the centimetre-wavelength continuum from the ? Oph W photodissociation region) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 171.9 Td (Casassus, S., Vidal, M., Arce-Tord, C., Dickinson, C., White, G. J., Burton, M., Indermuehle, B., & Hensley, B. \(2021\).) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 161.4 Td (Resolved spectral variations of the centimetre-wavelength continuum from the ? Oph W photodissociation region.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 150.9 Td (Monthly Notices of the Royal Astronomical Society, 502\(1\), 589-600.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 140.4 Td (https://oro.open.ac.uk/75154/) Tj ET
+BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 769.9 Td (2023) Tj ET
+q 0.851 0.643 0.255 rg 56 765.4 26 2.2 re f Q
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 745.9 Td (V-LoTSS: The circularly polarised LOFAR Two-metre Sky Survey) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 734.4 Td (Callingham, J. R., Shimwell, T. W., Vedantham, H. K., Bassa, C. G., O’Sullivan, S. P., Yiu, T. W. H., Bloot, S., Best, P.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 723.9 Td (N., Hardcastle, M. J., Haverkorn, M., Kavanagh, R. D., Lamy, L., Pope, B. J. S., Röttgering, H. J. A., Schwarz, D. J.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 713.4 Td (Tasse, C., van Weeren, R. J., White, G. J., Zarka, P., …Zheng, J. \(2023\). V-LoTSS: The circularly polarised LOFAR) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 702.9 Td (Two-metre Sky Survey. Astronomy and Astrophysics, 670, A124.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 692.4 Td (https://oro.open.ac.uk/88112/) Tj ET
+BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 672.9 Td (2022) Tj ET
+q 0.851 0.643 0.255 rg 56 668.4 26 2.2 re f Q
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 648.9 Td (Filamentary structures of ionized gas in Cygnus X) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 637.4 Td (Emig, K. L., White, G. J., Salas, P., Karim, R. L., van Weeren, R. J., Teuben, P. J., Zavagno, A., Chiu, P., Haverkorn,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 626.9 Td (M., Oonk, J. B. R., Orrú, E., Polderman, I. M., Reich, W., Röttgering, H. J. A., & Tielens, A. G. G. M. \(2022\).) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 616.4 Td (Filamentary structures of ionized gas in Cygnus X. Astronomy and Astrophysics, 664, A88.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 605.9 Td (https://oro.open.ac.uk/85080/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 585.4 Td (Multiwavelength properties of 850-mum selected sources from the North Ecliptic Pole SCUBA-2 survey) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 573.9 Td (Shim, H., Lee, D., Kim, Y., Scott, D., Serjeant, S., Ao, Y., Barrufet, L., Chapman, S. C., Clements, D. L., Conselice, C.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 563.4 Td (J., Goto, T., Greve, T. R., Hwang, H. S., Im, M., Jeong, W.-S., Kim, H. K., Kim, M., Kim, S. J., Kong, A. K. H., …Woo,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 552.9 Td (J.-H. \(2022\). Multiwavelength properties of 850-mum selected sources from the North Ecliptic Pole SCUBA-2 survey.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 542.4 Td (Monthly Notices of the Royal Astronomical Society, 514\(2\), 2915-2935.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 531.9 Td (https://oro.open.ac.uk/84467/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 511.4 Td (Radio detection of chemically peculiar stars with LOFAR) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 499.9 Td (Hajduk, M., Leto, P., Vedantham, H., Trigilio, C., Haverkorn, M., Shimwell, T., Callingham, J. R., & White, G. J.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 489.4 Td (\(2022\). Radio detection of chemically peculiar stars with LOFAR. Astronomy and Astrophysics, 665, A152.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 478.9 Td (https://oro.open.ac.uk/86153/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 458.4 Td (The LOFAR Two-metre Sky Survey V. Second data release) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 446.9 Td (Shimwell, T. W., Hardcastle, M. J., Tasse, C., Best, P. N., Röttgering, H. J. A., Williams, W. L., Botteon, A., Drabent,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 436.4 Td (A., Mechev, A., Shulevski, A., van Weeren, R. J., Bester, L., Brüggen, M., Brunetti, G., Callingham, J. R., Chy?y, K. T.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 425.9 Td (Conway, J. E., Dijkema, T. J., Duncan, K., …Zheng, J. \(2022\). The LOFAR Two-metre Sky Survey V. Second data) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 415.4 Td (release. Astronomy and Astrophysics, 659, A1.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 404.9 Td (https://oro.open.ac.uk/82547/) Tj ET
+BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 385.4 Td (2021) Tj ET
+q 0.851 0.643 0.255 rg 56 380.9 26 2.2 re f Q
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 361.4 Td (A population of galaxy-scale jets discovered using LOFAR) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 349.9 Td (Webster, B., Croston, J. H., Mingo, B., Baldi, R. D., Barkus, B., Gürkan, G., Hardcastle, M. J., Morganti, R., Röttgering,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 339.4 Td (H. J. A., Sabater, J., Shimwell, T. W., Tasse, C., & White, G. J. \(2021\). A population of galaxy-scale jets discovered) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 328.9 Td (using LOFAR. Monthly Notices of the Royal Astronomical Society, 500\(4\), 4921-4936.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 318.4 Td (https://oro.open.ac.uk/73619/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 297.9 Td (Cloud structures in M 17 SWex: Possible cloud–cloud collision) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 286.4 Td (Kinoshita, S. W., Nakamura, F., Nguyen-Luong, Q., Wu, B., Shimoikura, T., Sugitani, K., Dobashi, K., Takemura, H.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 275.9 Td (Sanhueza, P., Kim, K.-T., Kang, H., Evans, N. J., White, G. J., & Fallscheer, C. \(2021\). Cloud structures in M 17) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 265.4 Td (SWex: Possible cloud–cloud collision. Publications of Astronomical Society of Japan, 73\(1\), S300-S320, psaa053.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 254.9 Td (https://oro.open.ac.uk/71155/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 234.4 Td (Evidence for Cold Plasma in Planetary Nebulae From Radio Observations With the LOw Frequency ARray) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 222.9 Td (\(LOFAR\)) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 211.4 Td (Hajduk, M., Haverkorn, M., Shimwell, T., Olech, M., Callingham, J. R., Vedantham, H. K., White, G. J., Iacobelli, M., &) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 200.9 Td (Drabent, A. \(2021\). Evidence for Cold Plasma in Planetary Nebulae From Radio Observations With the LOw Frequency) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 190.4 Td (ARray \(LOFAR\). Astrophysical Journal, 919\(2\), 121.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 179.9 Td (https://oro.open.ac.uk/79302/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 159.4 Td (Faint objects in motion: the new frontier of high precision astrometry) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 147.9 Td (Malbet, F., Boehm, C., Krone-Martins, A., Amorim, A., Anglada-Escudé, G., Brandeker, A., Courbin, F., Ensslin, T.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 137.4 Td (Falcão, A., Freese, K., Holl, B., Labadie, L., Léger, A., Mamon, G. A., McArthur, B., Mora, A., Shao, M., Sozzetti, A.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 126.9 Td (Spolyar, D., …Yamada, Y. \(2021\). Faint objects in motion: the new frontier of high precision astrometry. Experimental) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 116.4 Td (Astronomy, 51, 845-886.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 105.9 Td (https://oro.open.ac.uk/79105/) Tj ET
 BT /F1 8 Tf 0.420 0.450 0.500 rg 257.64 32 Td (page 3 of 52) Tj ET
 endstream
 endobj
 11 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R/Annots [<< /Subtype /Link /Rect [66 713.4 180.4 724.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/84467/) >> >> << /Subtype /Link /Rect [66 660.4 180.4 671.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/86153/) >> >> << /Subtype /Link /Rect [66 586.4 180.4 597.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/82547/) >> >> << /Subtype /Link /Rect [66 499.9 180.4 510.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/73619/) >> >> << /Subtype /Link /Rect [66 436.4 180.4 447.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/71155/) >> >> << /Subtype /Link /Rect [66 361.4 180.4 372.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/79302/) >> >> << /Subtype /Link /Rect [66 287.4 180.4 298.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/79105/) >> >> << /Subtype /Link /Rect [66 201.9 180.4 212.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/79300/) >> >> << /Subtype /Link /Rect [66 138.4 180.4 149.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/75154/) >> >>] >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R/Annots [<< /Subtype /Link /Rect [66 690.4 180.4 701.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/88112/) >> >> << /Subtype /Link /Rect [66 603.9 180.4 614.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/85080/) >> >> << /Subtype /Link /Rect [66 529.9 180.4 540.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/84467/) >> >> << /Subtype /Link /Rect [66 476.9 180.4 487.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/86153/) >> >> << /Subtype /Link /Rect [66 402.9 180.4 413.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/82547/) >> >> << /Subtype /Link /Rect [66 316.4 180.4 327.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/73619/) >> >> << /Subtype /Link /Rect [66 252.9 180.4 263.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/71155/) >> >> << /Subtype /Link /Rect [66 177.9 180.4 188.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/79302/) >> >> << /Subtype /Link /Rect [66 103.9 180.4 114.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/79105/) >> >>] >>
 endobj
 12 0 obj
-<< /Length 7539 >>
+<< /Length 7629 >>
 stream
 BT /F1 8 Tf 0.420 0.450 0.500 rg 56 791.9 Td (Glenn J. White — Publications) Tj ET
-BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 769.9 Td (2020) Tj ET
-q 0.851 0.643 0.255 rg 56 765.4 26 2.2 re f Q
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 745.9 Td (A high redshift population of galaxies at the North Ecliptic Pole) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 734.4 Td (Barrufet, L., Pearson, C., Serjeant, S., Ma?ek, K., Baronchelli, I., Campos-Varillas, M. C., White, G. J., Valtchanov, I.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 723.9 Td (Matsuhara, H., Conversi, L., Kim, S. J., Goto, T., Oi, N., Malkan, M., Kim, H., Ikeda, H., Takagi, T., Toba, Y., & Miyaji,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 713.4 Td (T. \(2020\). A high redshift population of galaxies at the North Ecliptic Pole. Astronomy and Astrophysics, 641, A129.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 702.9 Td (https://oro.open.ac.uk/74988/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 682.4 Td (CHIMPS2: Survey description and 12CO emission in the Galactic Centre) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 670.9 Td (Eden, D. J., Moore, T. J. T., Currie, M. J., Rigby, A. J., Rosolowsky, E., Su, Y., Kim, K.-T., Parsons, H., Morata, O.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 660.4 Td (Chen, H.-R., Minamidani, T., Park, G., Ragan, S. E., Urquhart, J. S., Rani, R., Tahani, K., Billington, S. J., Deb, S.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 649.9 Td (Figura, C., …Zhou, J. J. \(2020\). CHIMPS2: Survey description and 12CO emission in the Galactic Centre. Monthly) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 639.4 Td (Notices of the Royal Astronomical Society, 498\(4\), 5936-5951.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 628.9 Td (https://oro.open.ac.uk/72291/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 608.4 Td (Coherent radio emission from a quiescent red dwarf indicative of star–planet interaction) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 596.9 Td (Vedantham, H. K., Callingham, J. R., Shimwell, T. W., Tasse, C., Pope, B. J. S., Bedell, M., Snellen, I., Best, P.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 586.4 Td (Hardcastle, M. J., Haverkorn, M., Mechev, A., O’Sullivan, S. P., Röttgering, H. J. A., & White, G. J. \(2020\). Coherent) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 575.9 Td (radio emission from a quiescent red dwarf indicative of star–planet interaction. Nature Astronomy, 4\(6\), 577-583.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 565.4 Td (https://oro.open.ac.uk/77139/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 544.9 Td (Large-scale Molecular Gas Distribution in the M17 Cloud Complex: Dense Gas Conditions of Massive Star) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 533.4 Td (Formation?) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 521.9 Td (Nguyen-Luong, Q., Nakamura, F., Sugitani, K., Shimoikura, T., Dobashi, K., Kinoshita, S. W., Kim, K.-T., Kang, H.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 511.4 Td (Sanhueza, P., Evans II, N. J., & White, G. J. \(2020\). Large-scale Molecular Gas Distribution in the M17 Cloud) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 500.9 Td (Complex: Dense Gas Conditions of Massive Star Formation?. Astrophysical Journal, 891\(1\), 66.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 490.4 Td (https://oro.open.ac.uk/70390/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 469.9 Td (NEPSC2, the North Ecliptic Pole SCUBA-2 survey: 850-<i>mu</i>m map and catalogue of 850-<i>mu</i>m selected) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 458.4 Td (sources over 2 deg<sup>2</sup>) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 446.9 Td (Shim, H., Kim, Y., Lee, D., Lee, H. M., Goto, T., Matsuhara, H., Scott, D., Serjeant, S., Ao, Y., Barrufet, L., Chapman,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 436.4 Td (S., Clements, D. L., Conselice, C. J., Greve, T. R., Hashimoto, T., Hwang, H. S., Im, M., Jeong, W.-S., Jiang, L.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 425.9 Td (…White, G. \(2020\). NEPSC2, the North Ecliptic Pole SCUBA-2 survey: 850-mum map and catalogue of 850-mum selected) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 415.4 Td (sources over 2 deg2. Monthly Notices of the Royal Astronomical Society, 498\(4\), 5065-5079.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 404.9 Td (https://oro.open.ac.uk/71997/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 384.4 Td (One- and two-point source statistics from the LOFAR Two-metre Sky Survey first data release) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 372.9 Td (Siewert, T. M., Hale, C., Bhardwaj, N., Biermann, M., Bacon, D. J., Jarvis, M., Röttgering, H. J. A., Schwarz, D. J.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 362.4 Td (Shimwell, T., Best, P. N., Duncan, K. J., Hardcastle, M. J., Sabater, J., Tasse, C., White, G. J., & Williams, W. L.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 351.9 Td (\(2020\). One- and two-point source statistics from the LOFAR Two-metre Sky Survey first data release. Astronomy and) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 341.4 Td (Astrophysics, 643, A100.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 330.9 Td (https://oro.open.ac.uk/77107/) Tj ET
-BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 311.4 Td (2019) Tj ET
-q 0.851 0.643 0.255 rg 56 306.9 26 2.2 re f Q
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 287.4 Td (A low-frequency view of mixed-morphology supernova remnant VRO 42.05.01, and its neighbourhood) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 275.9 Td (Arias, M., Vink, J., Iacobelli, M., Dom?ek, V., Haverkorn, M., Oonk, J. B. R., Polderman, I., Reich, W., White, G. J., &) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 265.4 Td (Zhou, P. \(2019\). A low-frequency view of mixed-morphology supernova remnant VRO 42.05.01, and its) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 254.9 Td (neighbourhood. Astronomy and Astrophysics, 622, A6.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 244.4 Td (https://oro.open.ac.uk/59475/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 223.9 Td (AKARI NEP field: Point source catalogs from GALEX and Herschel observations and selection of candidate lensed) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 212.4 Td (sub-millimeter galaxies) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 200.9 Td (Burgarella, D., Mazyed, F., Oi, N., Goto, T., Buat, V., Malkan, M., Lee, H. M., Matsuhara, H., Pearson, C., Serjeant, S.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 190.4 Td (White, G. J., & Barrufet de Soto, L. \(2019\). AKARI NEP field: Point source catalogs from GALEX and Herschel) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 179.9 Td (observations and selection of candidate lensed sub-millimeter galaxies. Publications of Astronomical Society of Japan,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 169.4 Td (71\(1\), 12.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 158.9 Td (https://oro.open.ac.uk/58909/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 138.4 Td (First look at the giant radio galaxy 3C 236 with LOFAR) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 126.9 Td (Shulevski, A., Barthel, P. D., Morganti, R., Harwood, J. J., Brienza, M., Shimwell, T. W., Röttgering, H. J. A., White, G.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 116.4 Td (J., Callingham, J. R., Mooney, S., & Rafferty, D. A. \(2019\). First look at the giant radio galaxy 3C 236 with LOFAR.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 105.9 Td (Astronomy and Astrophysics, 628, A69.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 95.4 Td (https://oro.open.ac.uk/66281/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 768.9 Td (Globules and pillars in Cygnus X: III. Herschel and upGREAT/SOFIA far-infrared spectroscopy of the globule IRAS) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 757.4 Td (20319+3958 in Cygnus X) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 745.9 Td (Schneider, N., Röllig, M., Polehampton, E. T., Comerón, F., Djupvik, A. A., Makai, Z., Buchbender, C., Simon, R.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 735.4 Td (Bontemps, S., Güsten, R., White, G., Okada, Y., Parikka, A., & Rothbart, N. \(2021\). Globules and pillars in Cygnus X: III.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 724.9 Td (Herschel and upGREAT/SOFIA far-infrared spectroscopy of the globule IRAS 20319+3958 in Cygnus X. Astronomy and) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 714.4 Td (Astrophysics, 653, A108.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 703.9 Td (https://oro.open.ac.uk/79300/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 683.4 Td (Resolved spectral variations of the centimetre-wavelength continuum from the ? Oph W photodissociation region) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 671.9 Td (Casassus, S., Vidal, M., Arce-Tord, C., Dickinson, C., White, G. J., Burton, M., Indermuehle, B., & Hensley, B. \(2021\).) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 661.4 Td (Resolved spectral variations of the centimetre-wavelength continuum from the ? Oph W photodissociation region.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 650.9 Td (Monthly Notices of the Royal Astronomical Society, 502\(1\), 589-600.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 640.4 Td (https://oro.open.ac.uk/75154/) Tj ET
+BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 620.9 Td (2020) Tj ET
+q 0.851 0.643 0.255 rg 56 616.4 26 2.2 re f Q
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 596.9 Td (A high redshift population of galaxies at the North Ecliptic Pole) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 585.4 Td (Barrufet, L., Pearson, C., Serjeant, S., Ma?ek, K., Baronchelli, I., Campos-Varillas, M. C., White, G. J., Valtchanov, I.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 574.9 Td (Matsuhara, H., Conversi, L., Kim, S. J., Goto, T., Oi, N., Malkan, M., Kim, H., Ikeda, H., Takagi, T., Toba, Y., & Miyaji,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 564.4 Td (T. \(2020\). A high redshift population of galaxies at the North Ecliptic Pole. Astronomy and Astrophysics, 641, A129.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 553.9 Td (https://oro.open.ac.uk/74988/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 533.4 Td (CHIMPS2: Survey description and 12CO emission in the Galactic Centre) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 521.9 Td (Eden, D. J., Moore, T. J. T., Currie, M. J., Rigby, A. J., Rosolowsky, E., Su, Y., Kim, K.-T., Parsons, H., Morata, O.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 511.4 Td (Chen, H.-R., Minamidani, T., Park, G., Ragan, S. E., Urquhart, J. S., Rani, R., Tahani, K., Billington, S. J., Deb, S.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 500.9 Td (Figura, C., …Zhou, J. J. \(2020\). CHIMPS2: Survey description and 12CO emission in the Galactic Centre. Monthly) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 490.4 Td (Notices of the Royal Astronomical Society, 498\(4\), 5936-5951.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 479.9 Td (https://oro.open.ac.uk/72291/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 459.4 Td (Coherent radio emission from a quiescent red dwarf indicative of star–planet interaction) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 447.9 Td (Vedantham, H. K., Callingham, J. R., Shimwell, T. W., Tasse, C., Pope, B. J. S., Bedell, M., Snellen, I., Best, P.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 437.4 Td (Hardcastle, M. J., Haverkorn, M., Mechev, A., O’Sullivan, S. P., Röttgering, H. J. A., & White, G. J. \(2020\). Coherent) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 426.9 Td (radio emission from a quiescent red dwarf indicative of star–planet interaction. Nature Astronomy, 4\(6\), 577-583.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 416.4 Td (https://oro.open.ac.uk/77139/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 395.9 Td (Large-scale Molecular Gas Distribution in the M17 Cloud Complex: Dense Gas Conditions of Massive Star) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 384.4 Td (Formation?) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 372.9 Td (Nguyen-Luong, Q., Nakamura, F., Sugitani, K., Shimoikura, T., Dobashi, K., Kinoshita, S. W., Kim, K.-T., Kang, H.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 362.4 Td (Sanhueza, P., Evans II, N. J., & White, G. J. \(2020\). Large-scale Molecular Gas Distribution in the M17 Cloud) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 351.9 Td (Complex: Dense Gas Conditions of Massive Star Formation?. Astrophysical Journal, 891\(1\), 66.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 341.4 Td (https://oro.open.ac.uk/70390/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 320.9 Td (NEPSC2, the North Ecliptic Pole SCUBA-2 survey: 850-<i>mu</i>m map and catalogue of 850-<i>mu</i>m selected) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 309.4 Td (sources over 2 deg<sup>2</sup>) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 297.9 Td (Shim, H., Kim, Y., Lee, D., Lee, H. M., Goto, T., Matsuhara, H., Scott, D., Serjeant, S., Ao, Y., Barrufet, L., Chapman,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 287.4 Td (S., Clements, D. L., Conselice, C. J., Greve, T. R., Hashimoto, T., Hwang, H. S., Im, M., Jeong, W.-S., Jiang, L.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 276.9 Td (…White, G. \(2020\). NEPSC2, the North Ecliptic Pole SCUBA-2 survey: 850-mum map and catalogue of 850-mum selected) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 266.4 Td (sources over 2 deg2. Monthly Notices of the Royal Astronomical Society, 498\(4\), 5065-5079.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 255.9 Td (https://oro.open.ac.uk/71997/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 235.4 Td (One- and two-point source statistics from the LOFAR Two-metre Sky Survey first data release) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 223.9 Td (Siewert, T. M., Hale, C., Bhardwaj, N., Biermann, M., Bacon, D. J., Jarvis, M., Röttgering, H. J. A., Schwarz, D. J.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 213.4 Td (Shimwell, T., Best, P. N., Duncan, K. J., Hardcastle, M. J., Sabater, J., Tasse, C., White, G. J., & Williams, W. L.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 202.9 Td (\(2020\). One- and two-point source statistics from the LOFAR Two-metre Sky Survey first data release. Astronomy and) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 192.4 Td (Astrophysics, 643, A100.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 181.9 Td (https://oro.open.ac.uk/77107/) Tj ET
+BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 162.4 Td (2019) Tj ET
+q 0.851 0.643 0.255 rg 56 157.9 26 2.2 re f Q
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 138.4 Td (A low-frequency view of mixed-morphology supernova remnant VRO 42.05.01, and its neighbourhood) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 126.9 Td (Arias, M., Vink, J., Iacobelli, M., Dom?ek, V., Haverkorn, M., Oonk, J. B. R., Polderman, I., Reich, W., White, G. J., &) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 116.4 Td (Zhou, P. \(2019\). A low-frequency view of mixed-morphology supernova remnant VRO 42.05.01, and its) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 105.9 Td (neighbourhood. Astronomy and Astrophysics, 622, A6.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 95.4 Td (https://oro.open.ac.uk/59475/) Tj ET
 BT /F1 8 Tf 0.420 0.450 0.500 rg 257.64 32 Td (page 4 of 52) Tj ET
 endstream
 endobj
 13 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R/Annots [<< /Subtype /Link /Rect [66 700.9 180.4 711.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/74988/) >> >> << /Subtype /Link /Rect [66 626.9 180.4 637.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/72291/) >> >> << /Subtype /Link /Rect [66 563.4 180.4 574.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/77139/) >> >> << /Subtype /Link /Rect [66 488.4 180.4 499.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/70390/) >> >> << /Subtype /Link /Rect [66 402.9 180.4 413.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/71997/) >> >> << /Subtype /Link /Rect [66 328.9 180.4 339.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/77107/) >> >> << /Subtype /Link /Rect [66 242.4 180.4 253.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/59475/) >> >> << /Subtype /Link /Rect [66 156.9 180.4 167.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/58909/) >> >> << /Subtype /Link /Rect [66 93.4 180.4 104.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/66281/) >> >>] >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R/Annots [<< /Subtype /Link /Rect [66 701.9 180.4 712.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/79300/) >> >> << /Subtype /Link /Rect [66 638.4 180.4 649.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/75154/) >> >> << /Subtype /Link /Rect [66 551.9 180.4 562.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/74988/) >> >> << /Subtype /Link /Rect [66 477.9 180.4 488.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/72291/) >> >> << /Subtype /Link /Rect [66 414.4 180.4 425.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/77139/) >> >> << /Subtype /Link /Rect [66 339.4 180.4 350.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/70390/) >> >> << /Subtype /Link /Rect [66 253.9 180.4 264.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/71997/) >> >> << /Subtype /Link /Rect [66 179.9 180.4 190.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/77107/) >> >> << /Subtype /Link /Rect [66 93.4 180.4 104.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/59475/) >> >>] >>
 endobj
 14 0 obj
-<< /Length 7529 >>
+<< /Length 8017 >>
 stream
 BT /F1 8 Tf 0.420 0.450 0.500 rg 56 791.9 Td (Glenn J. White — Publications) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 768.9 Td (Herschel-HOBYS study of the earliest phases of high-mass star formation in NGC 6357) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 757.4 Td (Russeil, D., Figueira, M., Zavagno, A., Motte, F., Schneider, N., Men’shchikov, A., Bontemps, S., André, P., Anderson,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 746.9 Td (L. D., Benedettini, M., Didelon, P., Di Francesco, J., Elia, D., Könyves, V., Nguyen Luong, Q., Nony, T., Pezzuto, S.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 736.4 Td (Rygl, K. L. J., Schisano, E., …White, G. J. \(2019\). Herschel-HOBYS study of the earliest phases of high-mass star) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 725.9 Td (formation in NGC 6357. Astronomy and Astrophysics, 625, A134.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 715.4 Td (https://oro.open.ac.uk/61774/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 694.9 Td (SCOPE: SCUBA-2 Continuum Observations of Pre-protostellar Evolution – Survey Description and Compact) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 683.4 Td (Source Catalogue) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 671.9 Td (Eden, D. J., Liu, T., Kim, K.-T., Juvela, M., Liu, S. Y., Tatematsu, K., Di Francesco, J., Wang, K., Wu, Y., Thompson,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 661.4 Td (M. A., Fuller, G. A., Li, D., Ristorcelli, I., Kang, S., Hirano, N., Johnstone, D., Lin, Y., He, J. H., Koch, P. M., …Zuo, P.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 650.9 Td (\(2019\). SCOPE: SCUBA-2 Continuum Observations of Pre-protostellar Evolution – Survey Description and Compact) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 640.4 Td (Source Catalogue. Monthly Notices of the Royal Astronomical Society, 485\(2\), 2895-2908.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 629.9 Td (https://oro.open.ac.uk/59572/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 609.4 Td (The LOFAR Two-metre Sky Survey - II. First data release) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 597.9 Td (Shimwell, T. W., Tasse, C., Hardcastle, M. J., Mechev, A. P., Williams, W. L., Best, P. N., Röttgering, H. J. A.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 587.4 Td (Callingham, J. R., Dijkema, T. J., de Gasperin, F., Hoang, D. N., Hugo, B., Mirmont, M., Oonk, J. B. R., Prandoni, I.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 576.9 Td (Rafferty, D., Sabater, J., Smirnov, O., van Weeren, R. J., …Wilber, A. \(2019\). The LOFAR Two-metre Sky Survey - II.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 566.4 Td (First data release. Astronomy and Astrophysics, 622, A1.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 555.9 Td (https://oro.open.ac.uk/58195/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 535.4 Td (The LOFAR Two-metre Sky Survey - IV. First Data Release: Photometric redshifts and rest-frame magnitudes) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 523.9 Td (Duncan, K., Sabater, J., Rottgering, H., Jarvis, M., Smith, D. J. B., Best, P. N., Callingham, J. R., Cochrane, R.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 513.4 Td (Croston, J. H., Mingo, B., Morabito, L., Nisbet, D., Prandoni, I., Shimwell, T. W., Tasse, C., White, G. J., Williams, W.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 502.9 Td (L., Alegre, L., Chy?y, K. T., …van Weeren, R. J. \(2019\). The LOFAR Two-metre Sky Survey - IV. First Data Release:) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 492.4 Td (Photometric redshifts and rest-frame magnitudes. Astronomy and Astrophysics, 622, A3.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 481.9 Td (https://oro.open.ac.uk/57846/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 461.4 Td (Torus Constraints in ANEPD-CXO245: A Compton-thick AGN with Double-peaked Narrow Lines) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 449.9 Td (Miyaji, T., Herrera-Endoqui, M., Krumpe, M., Hanzawa, M., Shogaki, A., Matsuura, S., Tanimoto, A., Ueda, Y., Ishigaki,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 439.4 Td (T., Barrufet, L., Brunner, H., Matsuhara, H., Goto, T., Takagi, T., Pearson, C., Burgarella, D., Oi, N., Malkan, M., Toba,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 428.9 Td (Y., …Hanami, H. \(2019\). Torus Constraints in ANEPD-CXO245: A Compton-thick AGN with Double-peaked Narrow) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 418.4 Td (Lines. Astrophysical Journal Letters, 884\(1\), L10.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 407.9 Td (https://oro.open.ac.uk/68020/) Tj ET
-BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 388.4 Td (2018) Tj ET
-q 0.851 0.643 0.255 rg 56 383.9 26 2.2 re f Q
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 364.4 Td (LOFAR discovery of a double radio halo system in Abell 1758 and radio/X-ray study of the cluster pair) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 352.9 Td (Botteon, A., Shimwell, T. W., Bonafede, A., Dallacasa, D., Brunetti, G., Mandal, S., van Weeren, R. J., Brüggen, M.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 342.4 Td (Cassano, R., de Gasperin, F., Hoang, D. N., Hoeft, M., Röttgering, H. J. A., Savini, F., White, G. J., Wilber, A., & Venturi,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 331.9 Td (T. \(2018\). LOFAR discovery of a double radio halo system in Abell 1758 and radio/X-ray study of the cluster pair.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 321.4 Td (Monthly Notices of the Royal Astronomical Society, 478\(1\), 885-898.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 310.9 Td (https://oro.open.ac.uk/55001/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 290.4 Td (LOFAR reveals the giant: a low-frequency radio continuum study of the outflow in the nearby FR I radio galaxy) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 278.9 Td (3C 31) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 267.4 Td (Heesen, V., Croston, J. H., Morganti, R., Hardcastle, M. J., Stewart, A. J., Best, P. N., Broderick, J. W., Brüggen, M.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 256.9 Td (Brunetti, G., Chy?y, K. T., Harwood, J. J., Haverkorn, M., Hess, K. M., Intema, H. T., Jamrozy, M.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 246.4 Td (Kunert-Bajraszewska, M., McKean, J. P., Orrú, E., Röttgering, H. J. A., …Williams, W. L. \(2018\). LOFAR reveals the) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 235.9 Td (giant: a low-frequency radio continuum study of the outflow in the nearby FR I radio galaxy 3C 31. Monthly Notices of) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 225.4 Td (the Royal Astronomical Society, 474\(4\), 5049-5067.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 214.9 Td (https://oro.open.ac.uk/52617/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 194.4 Td (LOFAR-Boötes: Properties of high- and low-excitation radio galaxies at 0.5 < z < 2.0) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 182.9 Td (Williams, W. L., Calistro Rivera, G., Best, P. N., Hardcastle, M. J., Röttgering, H. J. A., Duncan, K. J., de Gasperin, F.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 172.4 Td (Jarvis, M. J., Miley, G. K., Mahony, E. K., Morabito, L. K., Nisbet, D. M., Prandoni, I., Smith, D. J. B., Tasse, C., &) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 161.9 Td (White, G. J. \(2018\). LOFAR-Boötes: Properties of high- and low-excitation radio galaxies at 0.5 < z < 2.0. Monthly) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 151.4 Td (Notices of the Royal Astronomical Society, 475\(3\), 3429-3452.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 140.9 Td (https://oro.open.ac.uk/52622/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 768.9 Td (AKARI NEP field: Point source catalogs from GALEX and Herschel observations and selection of candidate lensed) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 757.4 Td (sub-millimeter galaxies) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 745.9 Td (Burgarella, D., Mazyed, F., Oi, N., Goto, T., Buat, V., Malkan, M., Lee, H. M., Matsuhara, H., Pearson, C., Serjeant, S.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 735.4 Td (White, G. J., & Barrufet de Soto, L. \(2019\). AKARI NEP field: Point source catalogs from GALEX and Herschel) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 724.9 Td (observations and selection of candidate lensed sub-millimeter galaxies. Publications of Astronomical Society of Japan,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 714.4 Td (71\(1\), 12.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 703.9 Td (https://oro.open.ac.uk/58909/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 683.4 Td (First look at the giant radio galaxy 3C 236 with LOFAR) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 671.9 Td (Shulevski, A., Barthel, P. D., Morganti, R., Harwood, J. J., Brienza, M., Shimwell, T. W., Röttgering, H. J. A., White, G.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 661.4 Td (J., Callingham, J. R., Mooney, S., & Rafferty, D. A. \(2019\). First look at the giant radio galaxy 3C 236 with LOFAR.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 650.9 Td (Astronomy and Astrophysics, 628, A69.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 640.4 Td (https://oro.open.ac.uk/66281/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 619.9 Td (Herschel-HOBYS study of the earliest phases of high-mass star formation in NGC 6357) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 608.4 Td (Russeil, D., Figueira, M., Zavagno, A., Motte, F., Schneider, N., Men’shchikov, A., Bontemps, S., André, P., Anderson,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 597.9 Td (L. D., Benedettini, M., Didelon, P., Di Francesco, J., Elia, D., Könyves, V., Nguyen Luong, Q., Nony, T., Pezzuto, S.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 587.4 Td (Rygl, K. L. J., Schisano, E., …White, G. J. \(2019\). Herschel-HOBYS study of the earliest phases of high-mass star) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 576.9 Td (formation in NGC 6357. Astronomy and Astrophysics, 625, A134.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 566.4 Td (https://oro.open.ac.uk/61774/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 545.9 Td (SCOPE: SCUBA-2 Continuum Observations of Pre-protostellar Evolution – Survey Description and Compact) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 534.4 Td (Source Catalogue) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 522.9 Td (Eden, D. J., Liu, T., Kim, K.-T., Juvela, M., Liu, S. Y., Tatematsu, K., Di Francesco, J., Wang, K., Wu, Y., Thompson,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 512.4 Td (M. A., Fuller, G. A., Li, D., Ristorcelli, I., Kang, S., Hirano, N., Johnstone, D., Lin, Y., He, J. H., Koch, P. M., …Zuo, P.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 501.9 Td (\(2019\). SCOPE: SCUBA-2 Continuum Observations of Pre-protostellar Evolution – Survey Description and Compact) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 491.4 Td (Source Catalogue. Monthly Notices of the Royal Astronomical Society, 485\(2\), 2895-2908.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 480.9 Td (https://oro.open.ac.uk/59572/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 460.4 Td (The LOFAR Two-metre Sky Survey - II. First data release) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 448.9 Td (Shimwell, T. W., Tasse, C., Hardcastle, M. J., Mechev, A. P., Williams, W. L., Best, P. N., Röttgering, H. J. A.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 438.4 Td (Callingham, J. R., Dijkema, T. J., de Gasperin, F., Hoang, D. N., Hugo, B., Mirmont, M., Oonk, J. B. R., Prandoni, I.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 427.9 Td (Rafferty, D., Sabater, J., Smirnov, O., van Weeren, R. J., …Wilber, A. \(2019\). The LOFAR Two-metre Sky Survey - II.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 417.4 Td (First data release. Astronomy and Astrophysics, 622, A1.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 406.9 Td (https://oro.open.ac.uk/58195/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 386.4 Td (The LOFAR Two-metre Sky Survey - IV. First Data Release: Photometric redshifts and rest-frame magnitudes) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 374.9 Td (Duncan, K., Sabater, J., Rottgering, H., Jarvis, M., Smith, D. J. B., Best, P. N., Callingham, J. R., Cochrane, R.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 364.4 Td (Croston, J. H., Mingo, B., Morabito, L., Nisbet, D., Prandoni, I., Shimwell, T. W., Tasse, C., White, G. J., Williams, W.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 353.9 Td (L., Alegre, L., Chy?y, K. T., …van Weeren, R. J. \(2019\). The LOFAR Two-metre Sky Survey - IV. First Data Release:) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 343.4 Td (Photometric redshifts and rest-frame magnitudes. Astronomy and Astrophysics, 622, A3.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 332.9 Td (https://oro.open.ac.uk/57846/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 312.4 Td (Torus Constraints in ANEPD-CXO245: A Compton-thick AGN with Double-peaked Narrow Lines) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 300.9 Td (Miyaji, T., Herrera-Endoqui, M., Krumpe, M., Hanzawa, M., Shogaki, A., Matsuura, S., Tanimoto, A., Ueda, Y., Ishigaki,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 290.4 Td (T., Barrufet, L., Brunner, H., Matsuhara, H., Goto, T., Takagi, T., Pearson, C., Burgarella, D., Oi, N., Malkan, M., Toba,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 279.9 Td (Y., …Hanami, H. \(2019\). Torus Constraints in ANEPD-CXO245: A Compton-thick AGN with Double-peaked Narrow) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 269.4 Td (Lines. Astrophysical Journal Letters, 884\(1\), L10.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 258.9 Td (https://oro.open.ac.uk/68020/) Tj ET
+BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 239.4 Td (2018) Tj ET
+q 0.851 0.643 0.255 rg 56 234.9 26 2.2 re f Q
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 215.4 Td (LOFAR discovery of a double radio halo system in Abell 1758 and radio/X-ray study of the cluster pair) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 203.9 Td (Botteon, A., Shimwell, T. W., Bonafede, A., Dallacasa, D., Brunetti, G., Mandal, S., van Weeren, R. J., Brüggen, M.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 193.4 Td (Cassano, R., de Gasperin, F., Hoang, D. N., Hoeft, M., Röttgering, H. J. A., Savini, F., White, G. J., Wilber, A., & Venturi,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 182.9 Td (T. \(2018\). LOFAR discovery of a double radio halo system in Abell 1758 and radio/X-ray study of the cluster pair.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 172.4 Td (Monthly Notices of the Royal Astronomical Society, 478\(1\), 885-898.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 161.9 Td (https://oro.open.ac.uk/55001/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 141.4 Td (LOFAR reveals the giant: a low-frequency radio continuum study of the outflow in the nearby FR I radio galaxy) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 129.9 Td (3C 31) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 118.4 Td (Heesen, V., Croston, J. H., Morganti, R., Hardcastle, M. J., Stewart, A. J., Best, P. N., Broderick, J. W., Brüggen, M.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 107.9 Td (Brunetti, G., Chy?y, K. T., Harwood, J. J., Haverkorn, M., Hess, K. M., Intema, H. T., Jamrozy, M.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 97.4 Td (Kunert-Bajraszewska, M., McKean, J. P., Orrú, E., Röttgering, H. J. A., …Williams, W. L. \(2018\). LOFAR reveals the) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 86.9 Td (giant: a low-frequency radio continuum study of the outflow in the nearby FR I radio galaxy 3C 31. Monthly Notices of) Tj ET
 BT /F1 8 Tf 0.420 0.450 0.500 rg 257.64 32 Td (page 5 of 52) Tj ET
 endstream
 endobj
 15 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R/Annots [<< /Subtype /Link /Rect [66 713.4 180.4 724.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/61774/) >> >> << /Subtype /Link /Rect [66 627.9 180.4 638.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/59572/) >> >> << /Subtype /Link /Rect [66 553.9 180.4 564.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/58195/) >> >> << /Subtype /Link /Rect [66 479.9 180.4 490.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/57846/) >> >> << /Subtype /Link /Rect [66 405.9 180.4 416.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/68020/) >> >> << /Subtype /Link /Rect [66 308.9 180.4 319.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/55001/) >> >> << /Subtype /Link /Rect [66 212.9 180.4 223.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/52617/) >> >> << /Subtype /Link /Rect [66 138.9 180.4 149.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/52622/) >> >>] >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R/Annots [<< /Subtype /Link /Rect [66 701.9 180.4 712.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/58909/) >> >> << /Subtype /Link /Rect [66 638.4 180.4 649.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/66281/) >> >> << /Subtype /Link /Rect [66 564.4 180.4 575.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/61774/) >> >> << /Subtype /Link /Rect [66 478.9 180.4 489.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/59572/) >> >> << /Subtype /Link /Rect [66 404.9 180.4 415.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/58195/) >> >> << /Subtype /Link /Rect [66 330.9 180.4 341.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/57846/) >> >> << /Subtype /Link /Rect [66 256.9 180.4 267.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/68020/) >> >> << /Subtype /Link /Rect [66 159.9 180.4 170.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/55001/) >> >>] >>
 endobj
 16 0 obj
-<< /Length 7535 >>
+<< /Length 7719 >>
 stream
 BT /F1 8 Tf 0.420 0.450 0.500 rg 56 791.9 Td (Glenn J. White — Publications) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 768.9 Td (Polarized point sources in the LOFAR Two-meter Sky Survey: A preliminary catalog) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 757.4 Td (Van Eck, C. L., Haverkorn, M., Alves, M. I. R., Beck, R., Best, P., Carretti, E., Chy?y, K. T., Farnes, J. S., Ferrière, K.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 746.9 Td (Hardcastle, M. J., Heald, G., Horellou, C., Iacobelli, M., Jeli?, V., Mulcahy, D. D., O’Sullivan, S. P., Polderman, I. M.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 736.4 Td (Reich, W., Riseley, C. J., …White, G. J. \(2018\). Polarized point sources in the LOFAR Two-meter Sky Survey: A) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 725.9 Td (preliminary catalog. Astronomy and Astrophysics, 613, A58.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 715.4 Td (https://oro.open.ac.uk/55467/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 694.9 Td (Radio observations of the double-relic galaxy cluster Abell 1240) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 683.4 Td (Hoang, D. N., Shimwell, T. W., van Weeren, R. J., Intema, H. T., Röttgering, H. J. A., Andrade-Santos, F., Akamatsu, H.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 672.9 Td (Bonafede, A., Brunetti, G., Dawson, W. A., Golovich, N., Best, P. N., Botteon, A., Brüggen, M., Cassano, R., de Gasperin,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 662.4 Td (F., Hoeft, M., Stroe, A., & White, G. J. \(2018\). Radio observations of the double-relic galaxy cluster Abell 1240.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 651.9 Td (Monthly Notices of the Royal Astronomical Society, 478\(2\), 2218-2233.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 641.4 Td (https://oro.open.ac.uk/55010/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 620.9 Td (The JCMT Gould Belt Survey: A First Look at the Auriga–California Molecular Cloud with SCUBA-2) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 609.4 Td (Broekhoven-Fiene, H., Matthews, B. C., Harvey, P., Kirk, H., Chen, M., Currie, M. J., Pattle, K., Lane, J., Buckle, J.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 598.9 Td (Francesco, J. D., Drabek-Maunder, E., Johnstone, D., Berry, D. S., Fich, M., Hatchell, J., Jenness, T., Mottram, J. C.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 588.4 Td (Nutter, D., Pineda, J. E., …Zhu, M. \(2018\). The JCMT Gould Belt Survey: A First Look at the Auriga–California) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 577.9 Td (Molecular Cloud with SCUBA-2. Astrophysical Journal, 852\(2\), 73.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 567.4 Td (https://oro.open.ac.uk/54987/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 546.9 Td (The TOP-SCOPE Survey of Planck Galactic Cold Clumps: Survey Overview and Results of an Exemplar Source,) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 535.4 Td (PGCC G26.53+0.17) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 523.9 Td (Liu, T., Kim, K.-T., Juvela, M., Wang, K., Tatematsu, K., Francesco, J. D., Liu, S.-Y., Wu, Y., Thompson, M., Fuller, G.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 513.4 Td (Eden, D., Li, D., Ristorcelli, I., Kang, S., Lin, Y., Johnstone, D., He, J. H., Koch, P. M., Sanhueza, P., …Zhang, C.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 502.9 Td (\(2018\). The TOP-SCOPE Survey of Planck Galactic Cold Clumps: Survey Overview and Results of an Exemplar Source,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 492.4 Td (PGCC G26.53+0.17. Astrophysical Journal Supplement, 234\(2\), 28.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 481.9 Td (https://oro.open.ac.uk/54988/) Tj ET
-BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 462.4 Td (2017) Tj ET
-q 0.851 0.643 0.255 rg 56 457.9 26 2.2 re f Q
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 438.4 Td (AKARI Deep Field South: spectroscopic observations of infrared sources) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 426.9 Td (Sedgwick, C., Serjeant, S., Pearson, C., Matsuura, S., Shirahata, M., Matsuhara, H., Marchetti, L., White, G. J.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 416.4 Td (Vaccari, M., Baronchelli, I., Rodighiero, G., Hadsukade, B., Clements, D. L., & Amber, S. \(2017\). AKARI Deep Field) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 405.9 Td (South: spectroscopic observations of infrared sources. Publications of The Korean Astronomical Society, 32\(1\),) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 395.4 Td (281-285.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 384.9 Td (https://oro.open.ac.uk/49522/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 364.4 Td (AKARI all-sky bright source catalogue: far-infrared luminous quasars and the optical far-infrared correlation) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 352.9 Td (Sedgwick, C., Serjeant, S., Pearson, C., Yamamura, I., Makiuti, S., Ikeda, N., Fukuda, Y., Oyabu, S., Koga, T., Amber,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 342.4 Td (S., & White, G. J. \(2017\). AKARI all-sky bright source catalogue: far-infrared luminous quasars and the optical) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 331.9 Td (far-infrared correlation. Publications of The Korean Astronomical Society, 32\(1\), 305-307.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 321.4 Td (https://oro.open.ac.uk/49523/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 300.9 Td (AKARI-NEP: effects of AGN presence on SFR estimates of galaxies) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 289.4 Td (Marchetti, L., Feltre, A., Berta, S., Baronchelli, I., Serjeant, S., Vaccari, M., Bulgarella, D., Karouzos, M., Murata, K.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 278.9 Td (Oi, N., Pearson, C., Rodighiero, G., Segdwick, C., & White, G. J. \(2017\). AKARI-NEP: effects of AGN presence on SFR) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 268.4 Td (estimates of galaxies. Publications of The Korean Astronomical Society, 32\(1\), 239-244.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 257.9 Td (https://oro.open.ac.uk/49521/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 237.4 Td (Advantages of the AKARI FIR all-sky maps) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 225.9 Td (Doi, Y., Takita, S., Ootsubo, T., Arimatsu, K., Tanaka, M., Morishima, T., Kawada, M., Matsuura, S., Kitamura, Y.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 215.4 Td (Hattori, M., Nakagawa, T., White, G., & Ikeda, N. \(2017\). Advantages of the AKARI FIR all-sky maps. Publications of) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 204.9 Td (The Korean Astronomical Society, 32\(1\), 11-15.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 194.4 Td (https://oro.open.ac.uk/49517/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 173.9 Td (Deep LOFAR observations of the merging galaxy cluster CIZA J2242.8+5301) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 162.4 Td (Hoang, D. N., Shimwell, T. W., Stroe, A., Akamatsu, H., Brunetti, G., Donnert, J. M. F., Intema, H. T., Mulcahy, D. D.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 151.9 Td (Röttgering, H. J. A., van Weeren, R. J., Bonafede, A., Brüggen, M., Cassano, R., Chy?y, K. T., Ensslin, T., Ferrari, C., de) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 141.4 Td (Gasperin, F., Gu, L., Hoeft, M., …White, G. J. \(2017\). Deep LOFAR observations of the merging galaxy cluster CIZA) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 130.9 Td (J2242.8+5301. Monthly Notices of the Royal Astronomical Society, 471\(1\), 1107-1125.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 120.4 Td (https://oro.open.ac.uk/51074/) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 773.9 Td (the Royal Astronomical Society, 474\(4\), 5049-5067.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 763.4 Td (https://oro.open.ac.uk/52617/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 742.9 Td (LOFAR-Boötes: Properties of high- and low-excitation radio galaxies at 0.5 < z < 2.0) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 731.4 Td (Williams, W. L., Calistro Rivera, G., Best, P. N., Hardcastle, M. J., Röttgering, H. J. A., Duncan, K. J., de Gasperin, F.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 720.9 Td (Jarvis, M. J., Miley, G. K., Mahony, E. K., Morabito, L. K., Nisbet, D. M., Prandoni, I., Smith, D. J. B., Tasse, C., &) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 710.4 Td (White, G. J. \(2018\). LOFAR-Boötes: Properties of high- and low-excitation radio galaxies at 0.5 < z < 2.0. Monthly) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 699.9 Td (Notices of the Royal Astronomical Society, 475\(3\), 3429-3452.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 689.4 Td (https://oro.open.ac.uk/52622/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 668.9 Td (Polarized point sources in the LOFAR Two-meter Sky Survey: A preliminary catalog) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 657.4 Td (Van Eck, C. L., Haverkorn, M., Alves, M. I. R., Beck, R., Best, P., Carretti, E., Chy?y, K. T., Farnes, J. S., Ferrière, K.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 646.9 Td (Hardcastle, M. J., Heald, G., Horellou, C., Iacobelli, M., Jeli?, V., Mulcahy, D. D., O’Sullivan, S. P., Polderman, I. M.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 636.4 Td (Reich, W., Riseley, C. J., …White, G. J. \(2018\). Polarized point sources in the LOFAR Two-meter Sky Survey: A) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 625.9 Td (preliminary catalog. Astronomy and Astrophysics, 613, A58.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 615.4 Td (https://oro.open.ac.uk/55467/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 594.9 Td (Radio observations of the double-relic galaxy cluster Abell 1240) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 583.4 Td (Hoang, D. N., Shimwell, T. W., van Weeren, R. J., Intema, H. T., Röttgering, H. J. A., Andrade-Santos, F., Akamatsu, H.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 572.9 Td (Bonafede, A., Brunetti, G., Dawson, W. A., Golovich, N., Best, P. N., Botteon, A., Brüggen, M., Cassano, R., de Gasperin,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 562.4 Td (F., Hoeft, M., Stroe, A., & White, G. J. \(2018\). Radio observations of the double-relic galaxy cluster Abell 1240.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 551.9 Td (Monthly Notices of the Royal Astronomical Society, 478\(2\), 2218-2233.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 541.4 Td (https://oro.open.ac.uk/55010/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 520.9 Td (The JCMT Gould Belt Survey: A First Look at the Auriga–California Molecular Cloud with SCUBA-2) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 509.4 Td (Broekhoven-Fiene, H., Matthews, B. C., Harvey, P., Kirk, H., Chen, M., Currie, M. J., Pattle, K., Lane, J., Buckle, J.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 498.9 Td (Francesco, J. D., Drabek-Maunder, E., Johnstone, D., Berry, D. S., Fich, M., Hatchell, J., Jenness, T., Mottram, J. C.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 488.4 Td (Nutter, D., Pineda, J. E., …Zhu, M. \(2018\). The JCMT Gould Belt Survey: A First Look at the Auriga–California) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 477.9 Td (Molecular Cloud with SCUBA-2. Astrophysical Journal, 852\(2\), 73.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 467.4 Td (https://oro.open.ac.uk/54987/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 446.9 Td (The TOP-SCOPE Survey of Planck Galactic Cold Clumps: Survey Overview and Results of an Exemplar Source,) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 435.4 Td (PGCC G26.53+0.17) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 423.9 Td (Liu, T., Kim, K.-T., Juvela, M., Wang, K., Tatematsu, K., Francesco, J. D., Liu, S.-Y., Wu, Y., Thompson, M., Fuller, G.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 413.4 Td (Eden, D., Li, D., Ristorcelli, I., Kang, S., Lin, Y., Johnstone, D., He, J. H., Koch, P. M., Sanhueza, P., …Zhang, C.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 402.9 Td (\(2018\). The TOP-SCOPE Survey of Planck Galactic Cold Clumps: Survey Overview and Results of an Exemplar Source,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 392.4 Td (PGCC G26.53+0.17. Astrophysical Journal Supplement, 234\(2\), 28.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 381.9 Td (https://oro.open.ac.uk/54988/) Tj ET
+BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 362.4 Td (2017) Tj ET
+q 0.851 0.643 0.255 rg 56 357.9 26 2.2 re f Q
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 338.4 Td (AKARI Deep Field South: spectroscopic observations of infrared sources) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 326.9 Td (Sedgwick, C., Serjeant, S., Pearson, C., Matsuura, S., Shirahata, M., Matsuhara, H., Marchetti, L., White, G. J.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 316.4 Td (Vaccari, M., Baronchelli, I., Rodighiero, G., Hadsukade, B., Clements, D. L., & Amber, S. \(2017\). AKARI Deep Field) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 305.9 Td (South: spectroscopic observations of infrared sources. Publications of The Korean Astronomical Society, 32\(1\),) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 295.4 Td (281-285.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 284.9 Td (https://oro.open.ac.uk/49522/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 264.4 Td (AKARI all-sky bright source catalogue: far-infrared luminous quasars and the optical far-infrared correlation) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 252.9 Td (Sedgwick, C., Serjeant, S., Pearson, C., Yamamura, I., Makiuti, S., Ikeda, N., Fukuda, Y., Oyabu, S., Koga, T., Amber,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 242.4 Td (S., & White, G. J. \(2017\). AKARI all-sky bright source catalogue: far-infrared luminous quasars and the optical) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 231.9 Td (far-infrared correlation. Publications of The Korean Astronomical Society, 32\(1\), 305-307.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 221.4 Td (https://oro.open.ac.uk/49523/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 200.9 Td (AKARI-NEP: effects of AGN presence on SFR estimates of galaxies) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 189.4 Td (Marchetti, L., Feltre, A., Berta, S., Baronchelli, I., Serjeant, S., Vaccari, M., Bulgarella, D., Karouzos, M., Murata, K.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 178.9 Td (Oi, N., Pearson, C., Rodighiero, G., Segdwick, C., & White, G. J. \(2017\). AKARI-NEP: effects of AGN presence on SFR) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 168.4 Td (estimates of galaxies. Publications of The Korean Astronomical Society, 32\(1\), 239-244.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 157.9 Td (https://oro.open.ac.uk/49521/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 137.4 Td (Advantages of the AKARI FIR all-sky maps) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 125.9 Td (Doi, Y., Takita, S., Ootsubo, T., Arimatsu, K., Tanaka, M., Morishima, T., Kawada, M., Matsuura, S., Kitamura, Y.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 115.4 Td (Hattori, M., Nakagawa, T., White, G., & Ikeda, N. \(2017\). Advantages of the AKARI FIR all-sky maps. Publications of) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 104.9 Td (The Korean Astronomical Society, 32\(1\), 11-15.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 94.4 Td (https://oro.open.ac.uk/49517/) Tj ET
 BT /F1 8 Tf 0.420 0.450 0.500 rg 257.64 32 Td (page 6 of 52) Tj ET
 endstream
 endobj
 17 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R/Annots [<< /Subtype /Link /Rect [66 713.4 180.4 724.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/55467/) >> >> << /Subtype /Link /Rect [66 639.4 180.4 650.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/55010/) >> >> << /Subtype /Link /Rect [66 565.4 180.4 576.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/54987/) >> >> << /Subtype /Link /Rect [66 479.9 180.4 490.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/54988/) >> >> << /Subtype /Link /Rect [66 382.9 180.4 393.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49522/) >> >> << /Subtype /Link /Rect [66 319.4 180.4 330.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49523/) >> >> << /Subtype /Link /Rect [66 255.9 180.4 266.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49521/) >> >> << /Subtype /Link /Rect [66 192.4 180.4 203.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49517/) >> >> << /Subtype /Link /Rect [66 118.4 180.4 129.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/51074/) >> >>] >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R/Annots [<< /Subtype /Link /Rect [66 761.4 180.4 772.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/52617/) >> >> << /Subtype /Link /Rect [66 687.4 180.4 698.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/52622/) >> >> << /Subtype /Link /Rect [66 613.4 180.4 624.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/55467/) >> >> << /Subtype /Link /Rect [66 539.4 180.4 550.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/55010/) >> >> << /Subtype /Link /Rect [66 465.4 180.4 476.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/54987/) >> >> << /Subtype /Link /Rect [66 379.9 180.4 390.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/54988/) >> >> << /Subtype /Link /Rect [66 282.9 180.4 293.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49522/) >> >> << /Subtype /Link /Rect [66 219.4 180.4 230.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49523/) >> >> << /Subtype /Link /Rect [66 155.9 180.4 166.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49521/) >> >> << /Subtype /Link /Rect [66 92.4 180.4 103.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49517/) >> >>] >>
 endobj
 18 0 obj
-<< /Length 7412 >>
+<< /Length 7839 >>
 stream
 BT /F1 8 Tf 0.420 0.450 0.500 rg 56 791.9 Td (Glenn J. White — Publications) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 768.9 Td (FR II radio galaxies at low frequencies – II. Spectral ageing and source dynamics) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 757.4 Td (Harwood, J. J., Hardcastle, M. J., Morganti, R., Croston, J. H., Brüggen, M., Brunetti, G., Röttgering, H. J. A.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 746.9 Td (Shulevski, A., & White, G. J. \(2017\). FR II radio galaxies at low frequencies – II. Spectral ageing and source dynamics.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 736.4 Td (Monthly Notices of the Royal Astronomical Society, 469\(1\), 639-655.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 725.9 Td (https://oro.open.ac.uk/49245/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 705.4 Td (Far-infrared observations of a massive cluster forming in the Monoceros R2 filament hub) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 693.9 Td (Rayner, T. S. M., Griffin, M. J., Schneider, N., Motte, F., Könyves, V., André, P., Di Francesco, J., Didelon, P., Pattle,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 683.4 Td (K., Ward-Thompson, D., Anderson, L. D., Benedettini, M., Bernard, J.-P., Bontemps, S., Elia, D., Fuente, A.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 672.9 Td (Hennemann, M., Hill, T., Kirk, J., …White, G. J. \(2017\). Far-infrared observations of a massive cluster forming in the) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 662.4 Td (Monoceros R2 filament hub. Astronomy and Astrophysics, 607, A22.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 651.9 Td (https://oro.open.ac.uk/52623/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 631.4 Td (Galaxies on diet: feedback signatures in radio-AGN host galaxies) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 619.9 Td (Karouzos, M., Im, M., Trichas, M., Goto, T., Malkan, M., Ruiz, A., Jeon, Y., Kim, J. H., Lee, H. M., Kim, S. J., Oi, N.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 609.4 Td (Matsuhara, H., Takagi, T., Murata, K., Wada, T., Wada, K., Shim, H., Hanami, H., Serjeant, S., …Ohyama, Y. \(2017\).) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 598.9 Td (Galaxies on diet: feedback signatures in radio-AGN host galaxies. Publications of The Korean Astronomical Society,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 588.4 Td (32\(1\), 201-203.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 577.9 Td (https://oro.open.ac.uk/49518/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 557.4 Td (Herschel observations in the AKARI NEP field: initial source counts) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 545.9 Td (Pearson, C., Cheale, R., Serjeant, S., Matsuhara, H., White, G. J., Burgarella, D., Valtchanov, I., Altieri, B., Clements, D.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 535.4 Td (L., & Hopwood, R. \(2017\). Herschel observations in the AKARI NEP field: initial source counts. Publications of The) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 524.9 Td (Korean Astronomical Society, 32\(1\), 219-223.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 514.4 Td (https://oro.open.ac.uk/49520/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 493.9 Td (Hyper Suprime-Camera Survey of the Akari NEP Wide Field) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 482.4 Td (Goto, T., Toba, Y., Utsumi, Y., Oi, N., Takagi, T., Malkan, M., Ohayma, Y., Murata, K., Price, P., Karouzos, M.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 471.9 Td (Matsuhara, H., Nakagawa, T., Wada, T., Serjeant, S., Burgarella, D., Buat, V., Takada, M., Miyazaki, S., Oguri, M.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 461.4 Td (…AKARI All Sky Survey Team. \(2017\). Hyper Suprime-Camera Survey of the Akari NEP Wide Field. Publications of The) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 450.9 Td (Korean Astronomical Society, 32\(1\), 225-230.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 440.4 Td (https://oro.open.ac.uk/52625/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 419.9 Td (Overview of North Ecliptic Pole deep multi-wavelength survey \(NEP-DEEP\)) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 408.4 Td (Matsuhara, H., Wada, T., Oi, N., Takagi, T., Nakagawa, T., Murata, K., Goto, T., Oyabu, S., Takeuchi, T. T., Malek, K.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 397.9 Td (Solarz, A., Ohyama, Y., Miyaji, T., Krumpe, M., Lee, H. M., Pearson, C. P., Serjeant, S., White, G. J., Malkan, M. A.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 387.4 Td (…Pollo, A. \(2017\). Overview of North Ecliptic Pole deep multi-wavelength survey \(NEP-DEEP\). Publications of The) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 376.9 Td (Korean Astronomical Society, 32\(1\), 213-217.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 366.4 Td (https://oro.open.ac.uk/49519/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 345.9 Td (Radiative age mapping of the remnant radio galaxy B2 0924+30: the LOFAR perspective) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 334.4 Td (Shulevski, A., Morganti, R., Harwood, J. J., Barthel, P. D., Jamrozy, M., Brunetti, G., Röttgering, H. J. A., Murgia, M.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 323.9 Td (White, G. J., Croston, J. H., & Brüggen, M. \(2017\). Radiative age mapping of the remnant radio galaxy B2 0924+30:) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 313.4 Td (the LOFAR perspective. Astronomy and Astrophysics, 600, A65.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 302.9 Td (https://oro.open.ac.uk/48670/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 282.4 Td (Radio identifications in the NEP Deep Field) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 270.9 Td (White, G. J., Barrufet de Soto, L., Pearson, C., Serjeant, S., Lim, T., Matsuhara, H., Sirothia, S. K., Pal, S., & Karouzos,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 260.4 Td (M. \(2017\). Radio identifications in the NEP Deep Field. Publications of The Korean Astronomical Society, 32\(1\),) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 249.9 Td (231-233.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 239.4 Td (https://oro.open.ac.uk/49531/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 218.9 Td (SONS: The JCMT legacy survey of debris discs in the submillimetre) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 207.4 Td (Holland, W. S., Matthews, B. C., Kennedy, G. M., Greaves, J. S., Wyatt, M. C., Booth, M., Bastien, P., Bryden, G.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 196.9 Td (Butner, H., Chen, C. H., Chrysostomou, A., Davies, C. L., Dent, W. R. F., Francesco, J. D., Duchêne, G., Gibb, A. G.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 186.4 Td (Friberg, P., Ivison, R. J., Jenness, T., …Zuckerman, B. \(2017\). SONS: The JCMT legacy survey of debris discs in the) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 175.9 Td (submillimetre. Monthly Notices of the Royal Astronomical Society, 470\(3\), 3606-3663.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 165.4 Td (https://oro.open.ac.uk/49710/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 144.9 Td (Synthetic, Switchable Enzymes) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 133.4 Td (Norris, V., Krylov, S. N., Agarwal, P. K., & White, G. J. \(2017\). Synthetic, Switchable Enzymes. Journal of Molecular) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 122.9 Td (Microbiology and Biotechnology, 27\(2\), 117-127.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 112.4 Td (https://oro.open.ac.uk/48669/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 768.9 Td (Deep LOFAR observations of the merging galaxy cluster CIZA J2242.8+5301) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 757.4 Td (Hoang, D. N., Shimwell, T. W., Stroe, A., Akamatsu, H., Brunetti, G., Donnert, J. M. F., Intema, H. T., Mulcahy, D. D.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 746.9 Td (Röttgering, H. J. A., van Weeren, R. J., Bonafede, A., Brüggen, M., Cassano, R., Chy?y, K. T., Ensslin, T., Ferrari, C., de) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 736.4 Td (Gasperin, F., Gu, L., Hoeft, M., …White, G. J. \(2017\). Deep LOFAR observations of the merging galaxy cluster CIZA) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 725.9 Td (J2242.8+5301. Monthly Notices of the Royal Astronomical Society, 471\(1\), 1107-1125.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 715.4 Td (https://oro.open.ac.uk/51074/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 694.9 Td (FR II radio galaxies at low frequencies – II. Spectral ageing and source dynamics) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 683.4 Td (Harwood, J. J., Hardcastle, M. J., Morganti, R., Croston, J. H., Brüggen, M., Brunetti, G., Röttgering, H. J. A.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 672.9 Td (Shulevski, A., & White, G. J. \(2017\). FR II radio galaxies at low frequencies – II. Spectral ageing and source dynamics.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 662.4 Td (Monthly Notices of the Royal Astronomical Society, 469\(1\), 639-655.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 651.9 Td (https://oro.open.ac.uk/49245/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 631.4 Td (Far-infrared observations of a massive cluster forming in the Monoceros R2 filament hub) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 619.9 Td (Rayner, T. S. M., Griffin, M. J., Schneider, N., Motte, F., Könyves, V., André, P., Di Francesco, J., Didelon, P., Pattle,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 609.4 Td (K., Ward-Thompson, D., Anderson, L. D., Benedettini, M., Bernard, J.-P., Bontemps, S., Elia, D., Fuente, A.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 598.9 Td (Hennemann, M., Hill, T., Kirk, J., …White, G. J. \(2017\). Far-infrared observations of a massive cluster forming in the) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 588.4 Td (Monoceros R2 filament hub. Astronomy and Astrophysics, 607, A22.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 577.9 Td (https://oro.open.ac.uk/52623/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 557.4 Td (Galaxies on diet: feedback signatures in radio-AGN host galaxies) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 545.9 Td (Karouzos, M., Im, M., Trichas, M., Goto, T., Malkan, M., Ruiz, A., Jeon, Y., Kim, J. H., Lee, H. M., Kim, S. J., Oi, N.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 535.4 Td (Matsuhara, H., Takagi, T., Murata, K., Wada, T., Wada, K., Shim, H., Hanami, H., Serjeant, S., …Ohyama, Y. \(2017\).) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 524.9 Td (Galaxies on diet: feedback signatures in radio-AGN host galaxies. Publications of The Korean Astronomical Society,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 514.4 Td (32\(1\), 201-203.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 503.9 Td (https://oro.open.ac.uk/49518/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 483.4 Td (Herschel observations in the AKARI NEP field: initial source counts) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 471.9 Td (Pearson, C., Cheale, R., Serjeant, S., Matsuhara, H., White, G. J., Burgarella, D., Valtchanov, I., Altieri, B., Clements, D.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 461.4 Td (L., & Hopwood, R. \(2017\). Herschel observations in the AKARI NEP field: initial source counts. Publications of The) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 450.9 Td (Korean Astronomical Society, 32\(1\), 219-223.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 440.4 Td (https://oro.open.ac.uk/49520/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 419.9 Td (Hyper Suprime-Camera Survey of the Akari NEP Wide Field) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 408.4 Td (Goto, T., Toba, Y., Utsumi, Y., Oi, N., Takagi, T., Malkan, M., Ohayma, Y., Murata, K., Price, P., Karouzos, M.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 397.9 Td (Matsuhara, H., Nakagawa, T., Wada, T., Serjeant, S., Burgarella, D., Buat, V., Takada, M., Miyazaki, S., Oguri, M.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 387.4 Td (…AKARI All Sky Survey Team. \(2017\). Hyper Suprime-Camera Survey of the Akari NEP Wide Field. Publications of The) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 376.9 Td (Korean Astronomical Society, 32\(1\), 225-230.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 366.4 Td (https://oro.open.ac.uk/52625/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 345.9 Td (Overview of North Ecliptic Pole deep multi-wavelength survey \(NEP-DEEP\)) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 334.4 Td (Matsuhara, H., Wada, T., Oi, N., Takagi, T., Nakagawa, T., Murata, K., Goto, T., Oyabu, S., Takeuchi, T. T., Malek, K.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 323.9 Td (Solarz, A., Ohyama, Y., Miyaji, T., Krumpe, M., Lee, H. M., Pearson, C. P., Serjeant, S., White, G. J., Malkan, M. A.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 313.4 Td (…Pollo, A. \(2017\). Overview of North Ecliptic Pole deep multi-wavelength survey \(NEP-DEEP\). Publications of The) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 302.9 Td (Korean Astronomical Society, 32\(1\), 213-217.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 292.4 Td (https://oro.open.ac.uk/49519/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 271.9 Td (Radiative age mapping of the remnant radio galaxy B2 0924+30: the LOFAR perspective) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 260.4 Td (Shulevski, A., Morganti, R., Harwood, J. J., Barthel, P. D., Jamrozy, M., Brunetti, G., Röttgering, H. J. A., Murgia, M.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 249.9 Td (White, G. J., Croston, J. H., & Brüggen, M. \(2017\). Radiative age mapping of the remnant radio galaxy B2 0924+30:) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 239.4 Td (the LOFAR perspective. Astronomy and Astrophysics, 600, A65.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 228.9 Td (https://oro.open.ac.uk/48670/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 208.4 Td (Radio identifications in the NEP Deep Field) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 196.9 Td (White, G. J., Barrufet de Soto, L., Pearson, C., Serjeant, S., Lim, T., Matsuhara, H., Sirothia, S. K., Pal, S., & Karouzos,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 186.4 Td (M. \(2017\). Radio identifications in the NEP Deep Field. Publications of The Korean Astronomical Society, 32\(1\),) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 175.9 Td (231-233.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 165.4 Td (https://oro.open.ac.uk/49531/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 144.9 Td (SONS: The JCMT legacy survey of debris discs in the submillimetre) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 133.4 Td (Holland, W. S., Matthews, B. C., Kennedy, G. M., Greaves, J. S., Wyatt, M. C., Booth, M., Bastien, P., Bryden, G.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 122.9 Td (Butner, H., Chen, C. H., Chrysostomou, A., Davies, C. L., Dent, W. R. F., Francesco, J. D., Duchêne, G., Gibb, A. G.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 112.4 Td (Friberg, P., Ivison, R. J., Jenness, T., …Zuckerman, B. \(2017\). SONS: The JCMT legacy survey of debris discs in the) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 101.9 Td (submillimetre. Monthly Notices of the Royal Astronomical Society, 470\(3\), 3606-3663.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 91.4 Td (https://oro.open.ac.uk/49710/) Tj ET
 BT /F1 8 Tf 0.420 0.450 0.500 rg 257.64 32 Td (page 7 of 52) Tj ET
 endstream
 endobj
 19 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R/Annots [<< /Subtype /Link /Rect [66 723.9 180.4 734.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49245/) >> >> << /Subtype /Link /Rect [66 649.9 180.4 660.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/52623/) >> >> << /Subtype /Link /Rect [66 575.9 180.4 586.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49518/) >> >> << /Subtype /Link /Rect [66 512.4 180.4 523.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49520/) >> >> << /Subtype /Link /Rect [66 438.4 180.4 449.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/52625/) >> >> << /Subtype /Link /Rect [66 364.4 180.4 375.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49519/) >> >> << /Subtype /Link /Rect [66 300.9 180.4 311.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/48670/) >> >> << /Subtype /Link /Rect [66 237.4 180.4 248.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49531/) >> >> << /Subtype /Link /Rect [66 163.4 180.4 174.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49710/) >> >> << /Subtype /Link /Rect [66 110.4 180.4 121.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/48669/) >> >>] >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R/Annots [<< /Subtype /Link /Rect [66 713.4 180.4 724.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/51074/) >> >> << /Subtype /Link /Rect [66 649.9 180.4 660.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49245/) >> >> << /Subtype /Link /Rect [66 575.9 180.4 586.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/52623/) >> >> << /Subtype /Link /Rect [66 501.9 180.4 512.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49518/) >> >> << /Subtype /Link /Rect [66 438.4 180.4 449.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49520/) >> >> << /Subtype /Link /Rect [66 364.4 180.4 375.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/52625/) >> >> << /Subtype /Link /Rect [66 290.4 180.4 301.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49519/) >> >> << /Subtype /Link /Rect [66 226.9 180.4 237.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/48670/) >> >> << /Subtype /Link /Rect [66 163.4 180.4 174.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49531/) >> >> << /Subtype /Link /Rect [66 89.4 180.4 100.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49710/) >> >>] >>
 endobj
 20 0 obj
-<< /Length 7636 >>
+<< /Length 8000 >>
 stream
 BT /F1 8 Tf 0.420 0.450 0.500 rg 56 791.9 Td (Glenn J. White — Publications) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 768.9 Td (The AGN population in the AKARI NEP Deep Field) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 757.4 Td (Barrufet de Soto, L., White, G. J., Pearson, C., Serjeant, S., Lim, T., Matsuhara, H., Oi, N., & Karouzos, M. \(2017\). The) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 746.9 Td (AGN population in the AKARI NEP Deep Field. Publications of The Korean Astronomical Society, 32\(1\), 271-273.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 736.4 Td (https://oro.open.ac.uk/49535/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 715.9 Td (The JCMT Gould Belt Survey: A First Look at IC 5146) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 704.4 Td (Johnstone, D., Ciccone, S., Kirk, H., Mairs, S., Buckle, J., Berry, D. S., Broekhoven-Fiene, H., Currie, M. J., Hatchell,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 693.9 Td (J., Jenness, T., Mottram, J. C., Pattle, K., Tisi, S., Francesco, J. D., Hogerheijde, M. R., Ward-Thompson, D., Bastien,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 683.4 Td (P., Bresnahan, D., Butner, H., …Zhu, M. \(2017\). The JCMT Gould Belt Survey: A First Look at IC 5146. Astrophysical) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 672.9 Td (Journal, 836\(1\), 132.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 662.4 Td (https://oro.open.ac.uk/48672/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 641.9 Td (The JCMT Gould Belt Survey: a first look at SCUBA-2 observations of the Lupus I molecular cloud) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 630.4 Td (Mowat, C., Hatchell, J., Rumble, D., Kirk, H., Buckle, J., Berry, D. S., Broekhoven-Fiene, H., Currie, M. J., Jenness, T.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 619.9 Td (Johnstone, D., Mottram, J. C., Pattle, K., Tisi, S., Di Francesco, J., Hogerheijde, M. R., Ward-Thompson, D., Bastien,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 609.4 Td (P., Bresnahan, D., Butner, H., …Zhu, M. \(2017\). The JCMT Gould Belt Survey: a first look at SCUBA-2 observations of) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 598.9 Td (the Lupus I molecular cloud. Monthly Notices of the Royal Astronomical Society, 467\(1\), 812-835.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 588.4 Td (https://oro.open.ac.uk/48227/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 567.9 Td (The JCMT Gould Belt Survey: first results from SCUBA-2 observations of the Cepheus Flare region) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 556.4 Td (Pattle, K., Ward-Thompson, D., Kirk, J. M., Di Francesco, J., Kirk, H., Mottram, J. C., Keown, J., Buckle, J., Beaulieu,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 545.9 Td (S. F., Berry, D. S., Broekhoven-Fiene, H., Currie, M. J., Fich, M., Hatchell, J., Jenness, T., Johnstone, D., Nutter, D.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 535.4 Td (Pineda, J. E., Quinn, C., …Zhu, M. \(2017\). The JCMT Gould Belt Survey: first results from SCUBA-2 observations of) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 524.9 Td (the Cepheus Flare region. Monthly Notices of the Royal Astronomical Society, 464\(4\), 4255-4281.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 514.4 Td (https://oro.open.ac.uk/47969/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 493.9 Td (The JCMT Plane Survey: First complete data release - emission maps and compact source catalogue) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 482.4 Td (Eden, D. J., Moore, T. J. T., Plume, R., Urquhart, J. S., Thompson, M. A., Parsons, H., Dempsey, J. T., Rigby, A. J.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 471.9 Td (Morgan, L. K., Thomas, H. S., Berry, D., Buckle, J., Brunt, C. M., Butner, H. M., Carretero, D., Chrysostomou, A., Currie,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 461.4 Td (M. J., deVilliers, H. M., Fich, M., …Zhu, M. \(2017\). The JCMT Plane Survey: First complete data release - emission) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 450.9 Td (maps and compact source catalogue. Monthly Notices of the Royal Astronomical Society, 469\(2\), 2163-2183.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 440.4 Td (https://oro.open.ac.uk/49244/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 419.9 Td (The LOFAR window on star-forming galaxies and AGNs - curved radio SEDs and IR-radio correlation at 0) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 408.4 Td (Calistro Rivera, G., Williams, W. L., Hardcastle, M. J., Duncan, K., Röttgering, H. J. A., Best, P. N., Brüggen, M., Chy?y,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 397.9 Td (K. T., Conselice, C. J., de Gasperin, F., Engels, D., Gürkan, G., Intema, H. T., Jarvis, M. J., Mahony, E. K., Miley, G. K.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 387.4 Td (Morabito, L. K., Prandoni, I., Sabater, J., …White, G. J. \(2017\). The LOFAR window on star-forming galaxies and AGNs) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 376.9 Td (- curved radio SEDs and IR-radio correlation at 0. Monthly Notices of the Royal Astronomical Society, 469\(3\),) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 366.4 Td (3468-3488.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 355.9 Td (https://oro.open.ac.uk/49538/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 335.4 Td (The Radio-far Infrared Correlation in the NEP Deep Field) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 323.9 Td (Barrufet, L., White, G. J., Pearson, C., Serjeant, S., Lim, T., Matsuhara, H., Oi, N., Karouzos, M., & AKARI-NEP, T.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 313.4 Td (\(2017\). The Radio-far Infrared Correlation in the NEP Deep Field. Publications of The Korean Astronomical Society,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 302.9 Td (32\(1\), 267-269.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 292.4 Td (https://oro.open.ac.uk/49534/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 271.9 Td (The SCUBA-2 Ambitious Sky Survey: a catalogue of beam-sized sources in the Galactic longitude range 120° to) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 260.4 Td (140°) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 248.9 Td (Nettke, W., Scott, D., Gibb, A. G., Thompson, M., Chrysostomou, A., Evans, A., Hill, T., Jenness, T., Joncas, G., Moore,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 238.4 Td (T., Serjeant, S., Urquhart, J., Vaccari, M., Weferling, B., White, G., & Zhu, M. \(2017\). The SCUBA-2 Ambitious Sky) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 227.9 Td (Survey: a catalogue of beam-sized sources in the Galactic longitude range 120° to 140°. Monthly Notices of the Royal) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 217.4 Td (Astronomical Society, 468\(1\), 250-260.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 206.9 Td (https://oro.open.ac.uk/48878/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 186.4 Td (The earliest phases of high-mass star formation, as seen in NGC 6334 by Herschel-HOBYS) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 174.9 Td (Tigé, J., Motte, F., Russeil, D., Zavagno, A., Hennemann, M., Schneider, N., Hill, T., Nguyen Luong, Q., Di Francesco,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 164.4 Td (J., Bontemps, S., Louvet, F., Didelon, P., Konyves, V., André, P., Leuleu, G., Bardagi, J., Anderson, L. D., Arzoumanian,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 153.9 Td (D., Benedettini, M., …White, G. J. \(2017\). The earliest phases of high-mass star formation, as seen in NGC 6334 by) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 143.4 Td (Herschel-HOBYS. Astronomy and Astrophysics, 602, 1-83, A77.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 132.9 Td (https://oro.open.ac.uk/49247/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 768.9 Td (Synthetic, Switchable Enzymes) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 757.4 Td (Norris, V., Krylov, S. N., Agarwal, P. K., & White, G. J. \(2017\). Synthetic, Switchable Enzymes. Journal of Molecular) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 746.9 Td (Microbiology and Biotechnology, 27\(2\), 117-127.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 736.4 Td (https://oro.open.ac.uk/48669/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 715.9 Td (The AGN population in the AKARI NEP Deep Field) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 704.4 Td (Barrufet de Soto, L., White, G. J., Pearson, C., Serjeant, S., Lim, T., Matsuhara, H., Oi, N., & Karouzos, M. \(2017\). The) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 693.9 Td (AGN population in the AKARI NEP Deep Field. Publications of The Korean Astronomical Society, 32\(1\), 271-273.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 683.4 Td (https://oro.open.ac.uk/49535/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 662.9 Td (The JCMT Gould Belt Survey: A First Look at IC 5146) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 651.4 Td (Johnstone, D., Ciccone, S., Kirk, H., Mairs, S., Buckle, J., Berry, D. S., Broekhoven-Fiene, H., Currie, M. J., Hatchell,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 640.9 Td (J., Jenness, T., Mottram, J. C., Pattle, K., Tisi, S., Francesco, J. D., Hogerheijde, M. R., Ward-Thompson, D., Bastien,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 630.4 Td (P., Bresnahan, D., Butner, H., …Zhu, M. \(2017\). The JCMT Gould Belt Survey: A First Look at IC 5146. Astrophysical) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 619.9 Td (Journal, 836\(1\), 132.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 609.4 Td (https://oro.open.ac.uk/48672/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 588.9 Td (The JCMT Gould Belt Survey: a first look at SCUBA-2 observations of the Lupus I molecular cloud) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 577.4 Td (Mowat, C., Hatchell, J., Rumble, D., Kirk, H., Buckle, J., Berry, D. S., Broekhoven-Fiene, H., Currie, M. J., Jenness, T.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 566.9 Td (Johnstone, D., Mottram, J. C., Pattle, K., Tisi, S., Di Francesco, J., Hogerheijde, M. R., Ward-Thompson, D., Bastien,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 556.4 Td (P., Bresnahan, D., Butner, H., …Zhu, M. \(2017\). The JCMT Gould Belt Survey: a first look at SCUBA-2 observations of) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 545.9 Td (the Lupus I molecular cloud. Monthly Notices of the Royal Astronomical Society, 467\(1\), 812-835.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 535.4 Td (https://oro.open.ac.uk/48227/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 514.9 Td (The JCMT Gould Belt Survey: first results from SCUBA-2 observations of the Cepheus Flare region) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 503.4 Td (Pattle, K., Ward-Thompson, D., Kirk, J. M., Di Francesco, J., Kirk, H., Mottram, J. C., Keown, J., Buckle, J., Beaulieu,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 492.9 Td (S. F., Berry, D. S., Broekhoven-Fiene, H., Currie, M. J., Fich, M., Hatchell, J., Jenness, T., Johnstone, D., Nutter, D.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 482.4 Td (Pineda, J. E., Quinn, C., …Zhu, M. \(2017\). The JCMT Gould Belt Survey: first results from SCUBA-2 observations of) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 471.9 Td (the Cepheus Flare region. Monthly Notices of the Royal Astronomical Society, 464\(4\), 4255-4281.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 461.4 Td (https://oro.open.ac.uk/47969/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 440.9 Td (The JCMT Plane Survey: First complete data release - emission maps and compact source catalogue) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 429.4 Td (Eden, D. J., Moore, T. J. T., Plume, R., Urquhart, J. S., Thompson, M. A., Parsons, H., Dempsey, J. T., Rigby, A. J.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 418.9 Td (Morgan, L. K., Thomas, H. S., Berry, D., Buckle, J., Brunt, C. M., Butner, H. M., Carretero, D., Chrysostomou, A., Currie,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 408.4 Td (M. J., deVilliers, H. M., Fich, M., …Zhu, M. \(2017\). The JCMT Plane Survey: First complete data release - emission) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 397.9 Td (maps and compact source catalogue. Monthly Notices of the Royal Astronomical Society, 469\(2\), 2163-2183.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 387.4 Td (https://oro.open.ac.uk/49244/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 366.9 Td (The LOFAR window on star-forming galaxies and AGNs - curved radio SEDs and IR-radio correlation at 0) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 355.4 Td (Calistro Rivera, G., Williams, W. L., Hardcastle, M. J., Duncan, K., Röttgering, H. J. A., Best, P. N., Brüggen, M., Chy?y,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 344.9 Td (K. T., Conselice, C. J., de Gasperin, F., Engels, D., Gürkan, G., Intema, H. T., Jarvis, M. J., Mahony, E. K., Miley, G. K.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 334.4 Td (Morabito, L. K., Prandoni, I., Sabater, J., …White, G. J. \(2017\). The LOFAR window on star-forming galaxies and AGNs) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 323.9 Td (- curved radio SEDs and IR-radio correlation at 0. Monthly Notices of the Royal Astronomical Society, 469\(3\),) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 313.4 Td (3468-3488.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 302.9 Td (https://oro.open.ac.uk/49538/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 282.4 Td (The Radio-far Infrared Correlation in the NEP Deep Field) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 270.9 Td (Barrufet, L., White, G. J., Pearson, C., Serjeant, S., Lim, T., Matsuhara, H., Oi, N., Karouzos, M., & AKARI-NEP, T.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 260.4 Td (\(2017\). The Radio-far Infrared Correlation in the NEP Deep Field. Publications of The Korean Astronomical Society,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 249.9 Td (32\(1\), 267-269.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 239.4 Td (https://oro.open.ac.uk/49534/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 218.9 Td (The SCUBA-2 Ambitious Sky Survey: a catalogue of beam-sized sources in the Galactic longitude range 120° to) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 207.4 Td (140°) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 195.9 Td (Nettke, W., Scott, D., Gibb, A. G., Thompson, M., Chrysostomou, A., Evans, A., Hill, T., Jenness, T., Joncas, G., Moore,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 185.4 Td (T., Serjeant, S., Urquhart, J., Vaccari, M., Weferling, B., White, G., & Zhu, M. \(2017\). The SCUBA-2 Ambitious Sky) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 174.9 Td (Survey: a catalogue of beam-sized sources in the Galactic longitude range 120° to 140°. Monthly Notices of the Royal) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 164.4 Td (Astronomical Society, 468\(1\), 250-260.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 153.9 Td (https://oro.open.ac.uk/48878/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 133.4 Td (The earliest phases of high-mass star formation, as seen in NGC 6334 by Herschel-HOBYS) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 121.9 Td (Tigé, J., Motte, F., Russeil, D., Zavagno, A., Hennemann, M., Schneider, N., Hill, T., Nguyen Luong, Q., Di Francesco,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 111.4 Td (J., Bontemps, S., Louvet, F., Didelon, P., Konyves, V., André, P., Leuleu, G., Bardagi, J., Anderson, L. D., Arzoumanian,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 100.9 Td (D., Benedettini, M., …White, G. J. \(2017\). The earliest phases of high-mass star formation, as seen in NGC 6334 by) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 90.4 Td (Herschel-HOBYS. Astronomy and Astrophysics, 602, 1-83, A77.) Tj ET
 BT /F1 8 Tf 0.420 0.450 0.500 rg 257.64 32 Td (page 8 of 52) Tj ET
 endstream
 endobj
 21 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R/Annots [<< /Subtype /Link /Rect [66 734.4 180.4 745.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49535/) >> >> << /Subtype /Link /Rect [66 660.4 180.4 671.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/48672/) >> >> << /Subtype /Link /Rect [66 586.4 180.4 597.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/48227/) >> >> << /Subtype /Link /Rect [66 512.4 180.4 523.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/47969/) >> >> << /Subtype /Link /Rect [66 438.4 180.4 449.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49244/) >> >> << /Subtype /Link /Rect [66 353.9 180.4 364.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49538/) >> >> << /Subtype /Link /Rect [66 290.4 180.4 301.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49534/) >> >> << /Subtype /Link /Rect [66 204.9 180.4 215.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/48878/) >> >> << /Subtype /Link /Rect [66 130.9 180.4 141.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49247/) >> >>] >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 20 0 R/Annots [<< /Subtype /Link /Rect [66 734.4 180.4 745.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/48669/) >> >> << /Subtype /Link /Rect [66 681.4 180.4 692.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49535/) >> >> << /Subtype /Link /Rect [66 607.4 180.4 618.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/48672/) >> >> << /Subtype /Link /Rect [66 533.4 180.4 544.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/48227/) >> >> << /Subtype /Link /Rect [66 459.4 180.4 470.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/47969/) >> >> << /Subtype /Link /Rect [66 385.4 180.4 396.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49244/) >> >> << /Subtype /Link /Rect [66 300.9 180.4 311.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49538/) >> >> << /Subtype /Link /Rect [66 237.4 180.4 248.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49534/) >> >> << /Subtype /Link /Rect [66 151.9 180.4 162.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/48878/) >> >>] >>
 endobj
 22 0 obj
-<< /Length 7562 >>
+<< /Length 7647 >>
 stream
 BT /F1 8 Tf 0.420 0.450 0.500 rg 56 791.9 Td (Glenn J. White — Publications) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 768.9 Td (Theia: Faint objects in motion or the new astrometry frontier) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 757.4 Td (Boehm, C., Krone-Martins, A., Amorim, A., Anglada-Escude, G., Brandeker, A., Courbin, F., Ensslin, T., Falcao, A.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 746.9 Td (Freese, K., Holl, B., Labadie, L., Leger, A., Malbet, F., Mamon, G., McArthur, B., Mora, A., Shao, M., Sozzetti, A.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 736.4 Td (Spolyar, D., …Wyse, R. \(2017\). Theia: Faint objects in motion or the new astrometry frontier. ArXiv e-prints.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 725.9 Td (https://oro.open.ac.uk/50213/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 705.4 Td (VizieR Online Data Catalog: LOFAR Boötes and 3C295 field sources \(van Weeren+, 2014\)) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 693.9 Td (van Weeren, R. J., Williams, W. L., Tasse, C., Rottgering, H. J. A., Rafferty, D. A., van der Tol, S., Heald, G., White, G.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 683.4 Td (J., Shulevski, A., Best, P., Intema, H. T., Bhatnagar, S., Reich, W., Steinmetz, M., van Velzen, S., Ensslin, T. A.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 672.9 Td (Prandoni, I., de Gasperin, F., Jamrozy, M., …Zarka, P. \(2017\). VizieR Online Data Catalog: LOFAR Boötes and 3C295) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 662.4 Td (field sources \(van Weeren+, 2014\) [Data set].) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 651.9 Td (https://oro.open.ac.uk/49524/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 631.4 Td (VizieR Online Data Catalog: LOFAR Two-metre Sky Survey \(Shimwell+, 2017\)) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 619.9 Td (Shimwell, H. ~. ~. a. B., White, G. J., & et, a. \(2017\). VizieR Online Data Catalog: LOFAR Two-metre Sky Survey) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 609.4 Td (\(Shimwell+, 2017\) [Data set].) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 598.9 Td (https://oro.open.ac.uk/49525/) Tj ET
-BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 579.4 Td (2016) Tj ET
-q 0.851 0.643 0.255 rg 56 574.9 26 2.2 re f Q
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 555.4 Td (A census of dense cores in the Taurus L1495 cloud from the Herschel Gould Belt Survey) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 543.9 Td (Marsh, K. A., Kirk, J. M., André, P., Griffin, M. J., Könyves, V., Palmeirim, P., Men'shchikov, A., Ward-Thompson, D.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 533.4 Td (Benedettini, M., Bresnahan, D. W., Di Francesco, J., Elia, D., Peretto, N., Pezzuto, S., Roy, A., Sadavoy, S., Schneider,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 522.9 Td (N., Spinoglio, L., & White, G. J. \(2016\). A census of dense cores in the Taurus L1495 cloud from the Herschel Gould) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 512.4 Td (Belt Survey. Monthly Notices of the Royal Astronomical Society, 459\(1\), 342-356.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 501.9 Td (https://oro.open.ac.uk/45591/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 481.4 Td (A plethora of diffuse steep spectrum radio sources in Abell 2034 revealed by LOFAR) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 469.9 Td (Shimwell, T. W., Luckin, J., Brüggen, M., Brunetti, G., Intema, H. T., Owers, M. S., Röttgering, H. J. A., Stroe, A., van) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 459.4 Td (Weeren, R. J., Williams, W. L., Cassano, R., de Gasperin, F., Heald, G. H., Hoang, D. N., Hardcastle, M. J., Sridhar, S.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 448.9 Td (S., Sabater, J., Best, P. N., Bonafede, A., …White, G. J. \(2016\). A plethora of diffuse steep spectrum radio sources in) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 438.4 Td (Abell 2034 revealed by LOFAR. Monthly Notices of the Royal Astronomical Society, 459\(1\), 277-290.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 427.9 Td (https://oro.open.ac.uk/45904/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 407.4 Td (CHIMPS: the <sup>13</sup>CO/C<sup>18</sup>O \(<i>J</i> = 3 -> 2\) Heterodyne Inner Milky Way Plane Survey) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 395.9 Td (Rigby, A. J., Moore, T. J. T., Plume, R., Eden, D. J., Urquhart, J. S., Thompson, M. A., Mottram, J. C., Brunt, C. M.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 385.4 Td (Butner, H. M., Dempsey, J. T., Gibson, S. J., Hatchell, J., Jenness, T., Kuno, N., Longmore, S. N., Morgan, L. K.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 374.9 Td (Polychroni, D., Thomas, H., White, G. J., & Zhu, M. \(2016\). CHIMPS: the 13CO/C18O \(J = 3 -> 2\) Heterodyne Inner) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 364.4 Td (Milky Way Plane Survey. Monthly Notices of the Royal Astronomical Society, 456\(3\), 2885-2899.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 353.9 Td (https://oro.open.ac.uk/45592/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 333.4 Td (Globules and pillars in Cygnus X. I. Herschel far-infrared imaging of the Cygnus OB2 environment) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 321.9 Td (Schneider, N., Bontemps, S., Motte, F., Blazere, A., André, P., Anderson, L. D., Arzoumanian, D., Comerón, F., Didelon,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 311.4 Td (P., Di Francesco, J., Duarte-Cabral, A., Guarcello, M. G., Hennemann, M., Hill, T., Könyves, V., Marston, A., Minier, V.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 300.9 Td (Rygl, K. L. J., Röllig, M., …Wright, N. J. \(2016\). Globules and pillars in Cygnus X. I. Herschel far-infrared imaging of the) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 290.4 Td (Cygnus OB2 environment. Astronomy and Astrophysics, 591, A40.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 279.9 Td (https://oro.open.ac.uk/47695/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 259.4 Td (LOFAR 150-MHz observations of the Boötes field: catalogue and source counts) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 247.9 Td (Williams, W. L., van Weeren, R. J., Röttgering, H. J. A., Best, P., Dijkema, T. J., de Gasperin, F., Hardcastle, M. J.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 237.4 Td (Heald, G., Prandoni, I., Sabater, J., Shimwell, T. W., Tasse, C., van Bemmel, I. M., Brüggen, M., Brunetti, G., Conway,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 226.9 Td (J. E., Ensslin, T., Engels, D., Falcke, H., …Zwart, J. T. L. \(2016\). LOFAR 150-MHz observations of the Boötes field:) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 216.4 Td (catalogue and source counts. Monthly Notices of the Royal Astronomical Society, 460\(3\), 2385-2412.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 205.9 Td (https://oro.open.ac.uk/47693/) Tj ET
-BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 185.4 Td (LOFAR Facet Calibration) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 173.9 Td (Weeren, R. J. v., Williams, W. L., Hardcastle, M. J., Shimwell, T. W., Rafferty, D. A., Sabater, J., Heald, G., Sridhar, S.) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 163.4 Td (S., Dijkema, T. J., Brunetti, G., Brüggen, M., Andrade-Santos, F., Ogrean, G. A., Röttgering, H. J. A., Dawson, W. A.,) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 152.9 Td (Forman, W. R., Gasperin, F. d., Jones, C., Miley, G. K., …White, G. J. \(2016\). LOFAR Facet Calibration. Astrophysical) Tj ET
-BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 142.4 Td (Journal Supplement, 223\(1\), 2.) Tj ET
-BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 131.9 Td (https://oro.open.ac.uk/45903/) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 773.9 Td (https://oro.open.ac.uk/49247/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 753.4 Td (Theia: Faint objects in motion or the new astrometry frontier) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 741.9 Td (Boehm, C., Krone-Martins, A., Amorim, A., Anglada-Escude, G., Brandeker, A., Courbin, F., Ensslin, T., Falcao, A.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 731.4 Td (Freese, K., Holl, B., Labadie, L., Leger, A., Malbet, F., Mamon, G., McArthur, B., Mora, A., Shao, M., Sozzetti, A.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 720.9 Td (Spolyar, D., …Wyse, R. \(2017\). Theia: Faint objects in motion or the new astrometry frontier. ArXiv e-prints.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 710.4 Td (https://oro.open.ac.uk/50213/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 689.9 Td (VizieR Online Data Catalog: LOFAR Boötes and 3C295 field sources \(van Weeren+, 2014\)) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 678.4 Td (van Weeren, R. J., Williams, W. L., Tasse, C., Rottgering, H. J. A., Rafferty, D. A., van der Tol, S., Heald, G., White, G.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 667.9 Td (J., Shulevski, A., Best, P., Intema, H. T., Bhatnagar, S., Reich, W., Steinmetz, M., van Velzen, S., Ensslin, T. A.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 657.4 Td (Prandoni, I., de Gasperin, F., Jamrozy, M., …Zarka, P. \(2017\). VizieR Online Data Catalog: LOFAR Boötes and 3C295) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 646.9 Td (field sources \(van Weeren+, 2014\) [Data set].) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 636.4 Td (https://oro.open.ac.uk/49524/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 615.9 Td (VizieR Online Data Catalog: LOFAR Two-metre Sky Survey \(Shimwell+, 2017\)) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 604.4 Td (Shimwell, H. ~. ~. a. B., White, G. J., & et, a. \(2017\). VizieR Online Data Catalog: LOFAR Two-metre Sky Survey) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 593.9 Td (\(Shimwell+, 2017\) [Data set].) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 583.4 Td (https://oro.open.ac.uk/49525/) Tj ET
+BT /F2 12.5 Tf 0.047 0.110 0.188 rg 56 563.9 Td (2016) Tj ET
+q 0.851 0.643 0.255 rg 56 559.4 26 2.2 re f Q
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 539.9 Td (A census of dense cores in the Taurus L1495 cloud from the Herschel Gould Belt Survey) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 528.4 Td (Marsh, K. A., Kirk, J. M., André, P., Griffin, M. J., Könyves, V., Palmeirim, P., Men'shchikov, A., Ward-Thompson, D.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 517.9 Td (Benedettini, M., Bresnahan, D. W., Di Francesco, J., Elia, D., Peretto, N., Pezzuto, S., Roy, A., Sadavoy, S., Schneider,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 507.4 Td (N., Spinoglio, L., & White, G. J. \(2016\). A census of dense cores in the Taurus L1495 cloud from the Herschel Gould) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 496.9 Td (Belt Survey. Monthly Notices of the Royal Astronomical Society, 459\(1\), 342-356.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 486.4 Td (https://oro.open.ac.uk/45591/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 465.9 Td (A plethora of diffuse steep spectrum radio sources in Abell 2034 revealed by LOFAR) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 454.4 Td (Shimwell, T. W., Luckin, J., Brüggen, M., Brunetti, G., Intema, H. T., Owers, M. S., Röttgering, H. J. A., Stroe, A., van) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 443.9 Td (Weeren, R. J., Williams, W. L., Cassano, R., de Gasperin, F., Heald, G. H., Hoang, D. N., Hardcastle, M. J., Sridhar, S.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 433.4 Td (S., Sabater, J., Best, P. N., Bonafede, A., …White, G. J. \(2016\). A plethora of diffuse steep spectrum radio sources in) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 422.9 Td (Abell 2034 revealed by LOFAR. Monthly Notices of the Royal Astronomical Society, 459\(1\), 277-290.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 412.4 Td (https://oro.open.ac.uk/45904/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 391.9 Td (CHIMPS: the <sup>13</sup>CO/C<sup>18</sup>O \(<i>J</i> = 3 -> 2\) Heterodyne Inner Milky Way Plane Survey) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 380.4 Td (Rigby, A. J., Moore, T. J. T., Plume, R., Eden, D. J., Urquhart, J. S., Thompson, M. A., Mottram, J. C., Brunt, C. M.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 369.9 Td (Butner, H. M., Dempsey, J. T., Gibson, S. J., Hatchell, J., Jenness, T., Kuno, N., Longmore, S. N., Morgan, L. K.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 359.4 Td (Polychroni, D., Thomas, H., White, G. J., & Zhu, M. \(2016\). CHIMPS: the 13CO/C18O \(J = 3 -> 2\) Heterodyne Inner) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 348.9 Td (Milky Way Plane Survey. Monthly Notices of the Royal Astronomical Society, 456\(3\), 2885-2899.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 338.4 Td (https://oro.open.ac.uk/45592/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 317.9 Td (Globules and pillars in Cygnus X. I. Herschel far-infrared imaging of the Cygnus OB2 environment) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 306.4 Td (Schneider, N., Bontemps, S., Motte, F., Blazere, A., André, P., Anderson, L. D., Arzoumanian, D., Comerón, F., Didelon,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 295.9 Td (P., Di Francesco, J., Duarte-Cabral, A., Guarcello, M. G., Hennemann, M., Hill, T., Könyves, V., Marston, A., Minier, V.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 285.4 Td (Rygl, K. L. J., Röllig, M., …Wright, N. J. \(2016\). Globules and pillars in Cygnus X. I. Herschel far-infrared imaging of the) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 274.9 Td (Cygnus OB2 environment. Astronomy and Astrophysics, 591, A40.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 264.4 Td (https://oro.open.ac.uk/47695/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 243.9 Td (LOFAR 150-MHz observations of the Boötes field: catalogue and source counts) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 232.4 Td (Williams, W. L., van Weeren, R. J., Röttgering, H. J. A., Best, P., Dijkema, T. J., de Gasperin, F., Hardcastle, M. J.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 221.9 Td (Heald, G., Prandoni, I., Sabater, J., Shimwell, T. W., Tasse, C., van Bemmel, I. M., Brüggen, M., Brunetti, G., Conway,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 211.4 Td (J. E., Ensslin, T., Engels, D., Falcke, H., …Zwart, J. T. L. \(2016\). LOFAR 150-MHz observations of the Boötes field:) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 200.9 Td (catalogue and source counts. Monthly Notices of the Royal Astronomical Society, 460\(3\), 2385-2412.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 190.4 Td (https://oro.open.ac.uk/47693/) Tj ET
+BT /F2 9.5 Tf 0.200 0.220 0.250 rg 56 169.9 Td (LOFAR Facet Calibration) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 158.4 Td (Weeren, R. J. v., Williams, W. L., Hardcastle, M. J., Shimwell, T. W., Rafferty, D. A., Sabater, J., Heald, G., Sridhar, S.) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 147.9 Td (S., Dijkema, T. J., Brunetti, G., Brüggen, M., Andrade-Santos, F., Ogrean, G. A., Röttgering, H. J. A., Dawson, W. A.,) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 137.4 Td (Forman, W. R., Gasperin, F. d., Jones, C., Miley, G. K., …White, G. J. \(2016\). LOFAR Facet Calibration. Astrophysical) Tj ET
+BT /F1 8.8 Tf 0.420 0.450 0.500 rg 66 126.9 Td (Journal Supplement, 223\(1\), 2.) Tj ET
+BT /F1 8.3 Tf 0.125 0.333 0.541 rg 66 116.4 Td (https://oro.open.ac.uk/45903/) Tj ET
 BT /F1 8 Tf 0.420 0.450 0.500 rg 257.64 32 Td (page 9 of 52) Tj ET
 endstream
 endobj
 23 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 22 0 R/Annots [<< /Subtype /Link /Rect [66 723.9 180.4 734.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/50213/) >> >> << /Subtype /Link /Rect [66 649.9 180.4 660.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49524/) >> >> << /Subtype /Link /Rect [66 596.9 180.4 607.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49525/) >> >> << /Subtype /Link /Rect [66 499.9 180.4 510.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/45591/) >> >> << /Subtype /Link /Rect [66 425.9 180.4 436.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/45904/) >> >> << /Subtype /Link /Rect [66 351.9 180.4 362.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/45592/) >> >> << /Subtype /Link /Rect [66 277.9 180.4 288.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/47695/) >> >> << /Subtype /Link /Rect [66 203.9 180.4 214.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/47693/) >> >> << /Subtype /Link /Rect [66 129.9 180.4 140.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/45903/) >> >>] >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 22 0 R/Annots [<< /Subtype /Link /Rect [66 771.9 180.4 782.9] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49247/) >> >> << /Subtype /Link /Rect [66 708.4 180.4 719.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/50213/) >> >> << /Subtype /Link /Rect [66 634.4 180.4 645.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49524/) >> >> << /Subtype /Link /Rect [66 581.4 180.4 592.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/49525/) >> >> << /Subtype /Link /Rect [66 484.4 180.4 495.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/45591/) >> >> << /Subtype /Link /Rect [66 410.4 180.4 421.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/45904/) >> >> << /Subtype /Link /Rect [66 336.4 180.4 347.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/45592/) >> >> << /Subtype /Link /Rect [66 262.4 180.4 273.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/47695/) >> >> << /Subtype /Link /Rect [66 188.4 180.4 199.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/47693/) >> >> << /Subtype /Link /Rect [66 114.4 180.4 125.4] /Border [0 0 0] /A << /S /URI /URI (https://oro.open.ac.uk/45903/) >> >>] >>
 endobj
 24 0 obj
 << /Length 8376 >>
@@ -3304,111 +3324,111 @@ xref
 0000000580 00000 n 
 0000000682 00000 n 
 0000000914 00000 n 
-0000007827 00000 n 
-0000008946 00000 n 
-0000016025 00000 n 
-0000017137 00000 n 
-0000024288 00000 n 
-0000025521 00000 n 
-0000033113 00000 n 
-0000034345 00000 n 
-0000041927 00000 n 
-0000043040 00000 n 
-0000050628 00000 n 
-0000051861 00000 n 
-0000059326 00000 n 
-0000060679 00000 n 
-0000068368 00000 n 
-0000069601 00000 n 
-0000077216 00000 n 
-0000078449 00000 n 
-0000086878 00000 n 
-0000088109 00000 n 
-0000095929 00000 n 
-0000097161 00000 n 
-0000105159 00000 n 
-0000106392 00000 n 
-0000114600 00000 n 
-0000115713 00000 n 
-0000123711 00000 n 
-0000125064 00000 n 
-0000132665 00000 n 
-0000133898 00000 n 
-0000141948 00000 n 
-0000143300 00000 n 
-0000151156 00000 n 
-0000152388 00000 n 
-0000159589 00000 n 
-0000160822 00000 n 
-0000167887 00000 n 
-0000169240 00000 n 
-0000177318 00000 n 
-0000178551 00000 n 
-0000186682 00000 n 
-0000188033 00000 n 
-0000195471 00000 n 
-0000196704 00000 n 
-0000204513 00000 n 
-0000205746 00000 n 
-0000213312 00000 n 
-0000214664 00000 n 
-0000221871 00000 n 
-0000223224 00000 n 
-0000231101 00000 n 
-0000232334 00000 n 
-0000240314 00000 n 
-0000241547 00000 n 
-0000249329 00000 n 
-0000250682 00000 n 
-0000258319 00000 n 
-0000259552 00000 n 
-0000266794 00000 n 
-0000268147 00000 n 
-0000275720 00000 n 
-0000277073 00000 n 
-0000284732 00000 n 
-0000286203 00000 n 
-0000293540 00000 n 
-0000294893 00000 n 
-0000301687 00000 n 
-0000303035 00000 n 
-0000309504 00000 n 
-0000310975 00000 n 
-0000317588 00000 n 
-0000319058 00000 n 
-0000326030 00000 n 
-0000327262 00000 n 
-0000334479 00000 n 
-0000335951 00000 n 
-0000343401 00000 n 
-0000344753 00000 n 
-0000351489 00000 n 
-0000352962 00000 n 
-0000360133 00000 n 
-0000361604 00000 n 
-0000368889 00000 n 
-0000370242 00000 n 
-0000376905 00000 n 
-0000378498 00000 n 
-0000384267 00000 n 
-0000385740 00000 n 
-0000391752 00000 n 
-0000393345 00000 n 
-0000399646 00000 n 
-0000401118 00000 n 
-0000407605 00000 n 
-0000409078 00000 n 
-0000415665 00000 n 
-0000417259 00000 n 
-0000423298 00000 n 
-0000424773 00000 n 
-0000431467 00000 n 
-0000433061 00000 n 
-0000439159 00000 n 
-0000440634 00000 n 
-0000442992 00000 n 
+0000007855 00000 n 
+0000009185 00000 n 
+0000017200 00000 n 
+0000018433 00000 n 
+0000025672 00000 n 
+0000026905 00000 n 
+0000034587 00000 n 
+0000035819 00000 n 
+0000043889 00000 n 
+0000045002 00000 n 
+0000052774 00000 n 
+0000054126 00000 n 
+0000062018 00000 n 
+0000063370 00000 n 
+0000071423 00000 n 
+0000072656 00000 n 
+0000080356 00000 n 
+0000081709 00000 n 
+0000090138 00000 n 
+0000091369 00000 n 
+0000099189 00000 n 
+0000100421 00000 n 
+0000108419 00000 n 
+0000109652 00000 n 
+0000117860 00000 n 
+0000118973 00000 n 
+0000126971 00000 n 
+0000128324 00000 n 
+0000135925 00000 n 
+0000137158 00000 n 
+0000145208 00000 n 
+0000146560 00000 n 
+0000154416 00000 n 
+0000155648 00000 n 
+0000162849 00000 n 
+0000164082 00000 n 
+0000171147 00000 n 
+0000172500 00000 n 
+0000180578 00000 n 
+0000181811 00000 n 
+0000189942 00000 n 
+0000191293 00000 n 
+0000198731 00000 n 
+0000199964 00000 n 
+0000207773 00000 n 
+0000209006 00000 n 
+0000216572 00000 n 
+0000217924 00000 n 
+0000225131 00000 n 
+0000226484 00000 n 
+0000234361 00000 n 
+0000235594 00000 n 
+0000243574 00000 n 
+0000244807 00000 n 
+0000252589 00000 n 
+0000253942 00000 n 
+0000261579 00000 n 
+0000262812 00000 n 
+0000270054 00000 n 
+0000271407 00000 n 
+0000278980 00000 n 
+0000280333 00000 n 
+0000287992 00000 n 
+0000289463 00000 n 
+0000296800 00000 n 
+0000298153 00000 n 
+0000304947 00000 n 
+0000306295 00000 n 
+0000312764 00000 n 
+0000314235 00000 n 
+0000320848 00000 n 
+0000322318 00000 n 
+0000329290 00000 n 
+0000330522 00000 n 
+0000337739 00000 n 
+0000339211 00000 n 
+0000346661 00000 n 
+0000348013 00000 n 
+0000354749 00000 n 
+0000356222 00000 n 
+0000363393 00000 n 
+0000364864 00000 n 
+0000372149 00000 n 
+0000373502 00000 n 
+0000380165 00000 n 
+0000381758 00000 n 
+0000387527 00000 n 
+0000389000 00000 n 
+0000395012 00000 n 
+0000396605 00000 n 
+0000402906 00000 n 
+0000404378 00000 n 
+0000410865 00000 n 
+0000412338 00000 n 
+0000418925 00000 n 
+0000420519 00000 n 
+0000426558 00000 n 
+0000428033 00000 n 
+0000434727 00000 n 
+0000436321 00000 n 
+0000442419 00000 n 
+0000443894 00000 n 
+0000446252 00000 n 
 trailer
 << /Size 110 /Root 1 0 R /Info 5 0 R >>
 startxref
-443627
+446887
 %%EOF
