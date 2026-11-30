@@ -141,10 +141,9 @@ class Doc:
 
 def build_pdf(data):
     pubs = data["publications"]
-    meta = data.get("meta", {})
     total = len(pubs)
     years = sorted({p["year"] for p in pubs}, reverse=True)
-    as_of = (meta.get("fetched") or "") or datetime.now().strftime("%Y-%m-%d")
+    generated = datetime.now().strftime("%d %B %Y").lstrip("0")
 
     doc = Doc()
     page = doc.page()
@@ -154,8 +153,8 @@ def build_pdf(data):
     doc.text(page, MARGIN_X, y, "Glenn J. White", "F2", 21, NAVY); y -= 20
     doc.text(page, MARGIN_X, y, "Publications", "F2", 14, GOLD); y -= 16
     doc.text(page, MARGIN_X, y,
-             "{} publications, {} – {} · list generated from the publication database ({}), each entry linked to ORO.".format(
-                 total, years[-1], years[0], as_of),
+             "{} publications, {} – {} · generated {} from the publication database, each entry linked to ORO.".format(
+                 total, years[-1], years[0], generated),
              "F1", 8.5, MUTED)
     y -= 8
     doc.rect(page, MARGIN_X, y, CONTENT_W, 1.2, GOLD)
